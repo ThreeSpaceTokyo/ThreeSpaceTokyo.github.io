@@ -9,15 +9,6 @@ toc_sticky: false
 
 ## Ongoing & Upcoming
 
-### SICK S□K - out/src — Berlin (2026)
-**Reception:** Saturday, November 21, 18:00–21:00  
-**Exhibition:** November 19–28, 12:00–19:00 (Thu & Fri until 17:00; closed Nov 24–25)
-
-Sick S□k - out/src - presents installations by Berlin across Three Space Tokyo's three floors, exploring how individuals and society shape one another. Humans have created systems and values to understand the world and relate to others; while these sustain society, they also blur the boundary between our own intentions and socially shaped values. The title "out/src" evokes "outsource," bringing together the external world ("out") and the source of individual thought and judgment ("src"). Through labelled fish connected by tubes, disordered meeting tables, ceramic figures bearing traces of removed labels, and a fictional promotional event for a luxury fruit, the exhibition examines living within social structures, searching for ways to engage with them, and entrusting ourselves to their mechanisms.
-
-**[Exhibition Page](/exhibitions/berlin-sick-sok-out-src/)** (Including Works for Purchase)
-
-
 ### WORKS IN PROGRESS – IN SITU: Creative Incubator Open Studio (2026)
 **Open Installation:** Sunday, December 6, 9:00–18:00  
 **Open Studio:** Thursday–Sunday, December 10–13, 12:00–18:00  
@@ -27,7 +18,22 @@ Sick S□k - out/src - presents installations by Berlin across Three Space Tokyo
 
 Since the summer, the artists of the Works in Progress – in situ creative incubator have gathered monthly at Three Space Tokyo and online to cross-pollinate their practices. Over five months, collage became syntax, silence became structure, and the space has become a living archive — a chimeric organism of distinct practices evolving individually and collectively. Works in Progress – in situ is not about completion; it is about holding space for what is still finding shape. On December 6 the installation process opens to visitors, with the chance to talk with the artists while they set up; the Open Studio then runs December 10–13. Move through the floors, listen across spaces, and observe how practices quietly converse — no interpretation required, just presence and dialogue.
 
+### OPEN — Rikako Otani (2026)
+**Reception:** Friday, December 18, 18:00–21:00  
+**Exhibition:** December 19–20, 12:00–18:00
+
+OPEN presents an installation of songs, sculptures, and videos by Rikako Otani, taking inspiration from Three Space Tokyo as a place where varied exhibitions bring different people together. The theme "open" brought to mind the act of opening notebooks and zippers: Otani fills notebooks with handwritten lyrics from songs composed around this theme, repeating the words across their pages. Printed on fabric and joined with zippers, these writings become parts of a larger installation. Bringing together song, fabric, and moving images, the exhibition invites visitors to experience the sense of opening up a space.
+
 ## Past
+
+### SICK S□K - out/src — Berlin (2026)
+**Reception:** Saturday, November 21, 18:00–21:00  
+**Exhibition:** November 19–28, 12:00–19:00 (Thu & Fri until 17:00; closed Nov 24–25)
+
+Sick S□k - out/src - presented installations by Berlin across Three Space Tokyo's three floors, exploring how individuals and society shape one another. Humans have created systems and values to understand the world and relate to others; while these sustain society, they also blur the boundary between our own intentions and socially shaped values. The title "out/src" evokes "outsource," bringing together the external world ("out") and the source of individual thought and judgment ("src"). Through labelled fish connected by tubes, disordered meeting tables, ceramic figures bearing traces of removed labels, and a fictional promotional event for a luxury fruit, the exhibition examined living within social structures, searching for ways to engage with them, and entrusting ourselves to their mechanisms.
+
+**[Exhibition Page](/exhibitions/berlin-sick-sok-out-src/)** (Including Works for Purchase)
+
 
 ### "... AND ALL OF HISTORY ROLLING TOWARDS THEM." — Niklas Viola (2026)
 **Reception:** Friday, October 30, 18:00–21:00  
