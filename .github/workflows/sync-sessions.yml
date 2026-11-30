@@ -1,4 +1,4 @@
-name: Sync Mendtokyo sessions from Google Sheet
+name: Sync MendTokyo sessions from Google Sheet
 
 on:
   schedule:
@@ -37,7 +37,7 @@ jobs:
           fi
           git config user.name "mendtokyo-sync[bot]"
           git config user.email "threespacetokyo@gmail.com"
-          git commit -m "Mendtokyo: sessions synced from schedule sheet"
+          git commit -m "MendTokyo: sessions synced from schedule sheet"
           # someone may have pushed meanwhile (e.g. Jia): rebase, then push
           git pull --rebase origin master
           git push

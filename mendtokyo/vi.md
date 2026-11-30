@@ -1,13 +1,13 @@
 ---
 layout: single
-title: "Mendtokyo — Workshop kintsugi tại Tokyo"
+title: "MendTokyo — Workshop kintsugi tại Tokyo"
 author_profile: false
 permalink: /mendtokyo/vi/
 lang: vi
 toc: false
 toc_sticky: false
 classes: wide
-excerpt: "Mendtokyo — workshop kintsugi nhóm nhỏ tại Asakusabashi, Tokyo. Hai giờ với sơn mài urushi tự nhiên và vàng thật: hoàn thiện một món đồ gốm cổ và mang về nhà."
+excerpt: "MendTokyo — workshop kintsugi nhóm nhỏ tại Asakusabashi, Tokyo. Hai giờ với sơn mài urushi tự nhiên và vàng thật: hoàn thiện một món đồ gốm cổ và mang về nhà."
 header:
   og_image: /assets/mending/hero-plate.jpg
 ---
@@ -68,22 +68,22 @@ header:
 
 {% include mendtokyo/sessions.html lang="vi" %}
 
-<p class="small">Thanh toán bằng thẻ qua Square khi đặt chỗ. Không có ngày phù hợp? <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20-%20ng%C3%A0y%20kh%C3%A1c">Hãy viết cho chúng tôi</a>.</p>
+<p class="small">Thanh toán bằng thẻ qua Square khi đặt chỗ. Không có ngày phù hợp? <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20ng%C3%A0y%20kh%C3%A1c">Hãy viết cho chúng tôi</a>.</p>
 
 <h2>Những điều cần biết</h2>
 <details><summary>Bao gồm những gì?</summary><p>Một món đồ gốm cổ đã chuẩn bị sẵn cho bạn, toàn bộ vật liệu gồm urushi tự nhiên và vàng thật, dụng cụ, tạp dề, ống tay và găng tay, cùng hộp bảo vệ kèm hướng dẫn chăm sóc.</p></details>
-<details><summary>Workshop dùng ngôn ngữ nào?</summary><p>Workshop diễn ra bằng tiếng Anh. Có thể sắp xếp buổi bằng tiếng Việt, tiếng Pháp hoặc tiếng Nhật — vui lòng <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20-%20ng%C3%B4n%20ng%E1%BB%AF">liên hệ</a> trước khi đặt chỗ.</p></details>
+<details><summary>Workshop dùng ngôn ngữ nào?</summary><p>Workshop diễn ra bằng tiếng Anh. Có thể sắp xếp buổi bằng tiếng Việt, tiếng Pháp hoặc tiếng Nhật — vui lòng <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20ng%C3%B4n%20ng%E1%BB%AF">liên hệ</a> trước khi đặt chỗ.</p></details>
 <details><summary>Cần mang theo gì?</summary><p>Không cần gì cả — tạp dề, ống tay và găng tay đã có sẵn. Hãy mặc trang phục không ngại dính một chút sơn. Nếu bạn dùng kính để nhìn gần, hãy mang theo: bạn sẽ vẽ những đường rất mảnh.</p></details>
 <details><summary>Tôi có thể mang đồ vỡ của mình đến không?</summary><p>Không trong hình thức này — một mối hàn truyền thống hoàn chỉnh cần nhiều tuần để các lớp sơn khô, nên mỗi khách làm việc trên món đồ chúng tôi chuẩn bị trước. Nếu bạn muốn sửa một món đồ cá nhân, hãy <a href="mailto:threespacetokyo@gmail.com?subject=S%E1%BB%ADa%20kintsugi">liên hệ</a> để trao đổi riêng.</p></details>
 <details><summary>Lưu ý về urushi</summary><p>Workshop sử dụng sơn mài urushi thật của Nhật Bản — một loại nhựa cây tự nhiên có thể gây kích ứng da hoặc dị ứng ở một số người khi chưa khô. Găng tay, ống tay và tạp dề bảo hộ được cung cấp. Khi tham gia, người tham gia tự chịu trách nhiệm về mọi phản ứng bất lợi do tiếp xúc với urushi. Nếu bạn từng dị ứng với sơn mài, xoài hoặc hạt điều (các loài cây họ hàng), vui lòng cho chúng tôi biết trước khi đặt chỗ.</p></details>
 <details><summary>Chăm sóc món đồ tại nhà</summary><p>Urushi là vật liệu “sống” và cần thời gian để khô cứng. Hãy để món đồ trong hộp ít nhất một tuần ở nơi ấm và ẩm, rồi dùng làm đồ trang trí trong hai đến ba tháng trước khi dùng đựng thức ăn. Sau đó: không máy rửa bát, không lò vi sóng, không ngâm nước — rửa nhẹ bằng tay và lau khô bằng khăn mềm. Bạn sẽ nhận hướng dẫn chăm sóc đầy đủ vào cuối buổi.</p></details>
 <details><summary>Độ tuổi</summary><p>Khách từ 12 tuổi trở lên. Khách 12–15 tuổi cần có người lớn cùng tham gia đi kèm.</p></details>
 <details><summary>Hủy đặt chỗ</summary><p>Hủy miễn phí đến 24 giờ trước buổi học. Sau đó chỗ không được hoàn tiền nhưng có thể chuyển cho người khác. Nếu chúng tôi phải hủy, bạn được hoàn tiền đầy đủ. Đặt chỗ qua các nền tảng khác tuân theo chính sách hủy của nền tảng đó.</p></details>
-<details><summary>Buổi riêng &amp; nhóm đông hơn</summary><p>Mỗi buổi tối đa bốn khách. Đặt cả bốn chỗ của một buổi còn trống để có workshop riêng, hoặc <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20nh%C3%B3m">liên hệ</a> nếu nhóm đông hơn bốn người hoặc muốn ngày giờ khác.</p></details>
+<details><summary>Buổi riêng &amp; nhóm đông hơn</summary><p>Mỗi buổi tối đa bốn khách. Đặt cả bốn chỗ của một buổi còn trống để có workshop riêng, hoặc <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20nh%C3%B3m">liên hệ</a> nếu nhóm đông hơn bốn người hoặc muốn ngày giờ khác.</p></details>
 
 <h2 id="location">Địa điểm</h2>
 {% include mendtokyo/location.html lang="vi" %}
 
-<p class="small" style="margin-top:2em;">Mendtokyo là dự án hợp tác giữa nghệ sĩ kintsugi Lynh Ko và Three Space Tokyo.</p>
+<p class="small" style="margin-top:2em;">MendTokyo là dự án hợp tác giữa nghệ sĩ kintsugi Lynh Ko và Three Space Tokyo.</p>
 
 </div>

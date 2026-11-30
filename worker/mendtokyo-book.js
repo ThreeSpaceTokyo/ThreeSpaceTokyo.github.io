@@ -1,12 +1,12 @@
 /**
- * Mendtokyo booking worker (Cloudflare Workers, free plan).
+ * MendTokyo booking worker (Cloudflare Workers, free plan).
  *
  *   GET /book?date=2026-12-02&time=14:00–16:00[&lang=en]
  *       -> finds (or creates) the Square item for that session, checks stock,
  *          creates a fresh single-use Square payment link and redirects the buyer to it.
  *          Sold out -> redirects back to the website.
  *   GET /seats
- *       -> JSON { "2026-12-02 14:00–16:00": 3, ... } live seats left for every Mendtokyo item.
+ *       -> JSON { "2026-12-02 14:00–16:00": 3, ... } live seats left for every MendTokyo item.
  *   GET /sessions
  *       -> JSON [ {date, time, link, channel, note}, ... ] upcoming sessions read live from the schedule sheet
  *          (SHEET_CSV_URL, defaults to Aya's sheet), past dates (Tokyo) removed, sorted.
@@ -34,7 +34,7 @@ export default {
       if (url.pathname === "/sessions") return json(await sessions(env), cors);
       if (url.pathname === "/inspect") return json(await inspect(env, url.searchParams.get("name") || ""), cors);
       if (url.pathname === "/book") return await book(url, env);
-      return new Response("Mendtokyo booking service", { status: 200 });
+      return new Response("MendTokyo booking service", { status: 200 });
     } catch (e) {
       console.log("error", e && e.stack || e);
       const lang = url.searchParams.get("lang") || "en";
@@ -265,7 +265,7 @@ async function book(url, env) {
   const left = (await counts(sq, env, [item.variationId]))[item.variationId];
   if (left !== undefined && left <= 0) return Response.redirect(sitePage(env, lang) + "?soldout=" + date + "#sessions", 302);
 
-  const desc = `Mendtokyo kintsugi workshop · ${prettyDate(date)}, ${time} · ${VENUE}. ` +
+  const desc = `MendTokyo kintsugi workshop · ${prettyDate(date)}, ${time} · ${VENUE}. ` +
                `One seat per ticket. Details, what to bring and cancellation terms: ${sitePage(env, "en")}`;
   const r = await sq("POST", "/online-checkout/payment-links", {
     idempotency_key: crypto.randomUUID(),

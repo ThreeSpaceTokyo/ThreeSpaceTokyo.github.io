@@ -1,13 +1,13 @@
 ---
 layout: single
-title: "Mendtokyo — Atelier de kintsugi à Tokyo"
+title: "MendTokyo — Atelier de kintsugi à Tokyo"
 author_profile: false
 permalink: /mendtokyo/fr/
 lang: fr
 toc: false
 toc_sticky: false
 classes: wide
-excerpt: "Mendtokyo — atelier de kintsugi en petit groupe à Asakusabashi, Tokyo. Deux heures avec de l’urushi naturel et de l’or véritable : terminez la réparation d’une pièce ancienne et repartez avec."
+excerpt: "MendTokyo — atelier de kintsugi en petit groupe à Asakusabashi, Tokyo. Deux heures avec de l’urushi naturel et de l’or véritable : terminez la réparation d’une pièce ancienne et repartez avec."
 header:
   og_image: /assets/mending/hero-plate.jpg
 ---
@@ -68,22 +68,22 @@ header:
 
 {% include mendtokyo/sessions.html lang="fr" %}
 
-<p class="small">Le paiement s’effectue par carte via Square au moment de la réservation. Aucune date ne vous convient ? <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20-%20autres%20dates">Écrivez-nous</a>.</p>
+<p class="small">Le paiement s’effectue par carte via Square au moment de la réservation. Aucune date ne vous convient ? <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20autres%20dates">Écrivez-nous</a>.</p>
 
 <h2>Bon à savoir</h2>
 <details><summary>Qu’est-ce qui est inclus ?</summary><p>Une pièce ancienne préparée pour vous, tout le matériel (urushi naturel et or véritable compris), les outils, tablier, manchettes et gants, ainsi qu’un emballage de protection avec les consignes d’entretien.</p></details>
-<details><summary>Dans quelle langue se déroule l’atelier ?</summary><p>L’atelier se déroule en anglais. Des séances en français, en japonais ou en vietnamien peuvent être organisées : <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20-%20langue">contactez-nous</a> avant de réserver.</p></details>
+<details><summary>Dans quelle langue se déroule l’atelier ?</summary><p>L’atelier se déroule en anglais. Des séances en français, en japonais ou en vietnamien peuvent être organisées : <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20langue">contactez-nous</a> avant de réserver.</p></details>
 <details><summary>Que dois-je apporter ?</summary><p>Rien n’est nécessaire : tabliers, manchettes et gants sont fournis. Portez des vêtements qui ne craignent pas une tache de laque. Si vous utilisez des lunettes pour le travail de près, pensez à les apporter : vous tracerez des lignes très fines.</p></details>
 <details><summary>Puis-je apporter mon propre objet cassé ?</summary><p>Pas dans ce format : une réparation traditionnelle complète demande plusieurs semaines de séchage entre les couches, c’est pourquoi chaque participant·e travaille sur une pièce que nous préparons à l’avance. Si vous souhaitez faire réparer un objet personnel, <a href="mailto:threespacetokyo@gmail.com?subject=Demande%20de%20r%C3%A9paration%20kintsugi">écrivez-nous</a> et nous en parlerons séparément.</p></details>
 <details><summary>À propos de l’urushi</summary><p>Cet atelier utilise de la véritable laque japonaise urushi, une sève naturelle qui peut provoquer, avant séchage, une irritation cutanée ou une réaction allergique chez certaines personnes. Gants, manchettes et tabliers de protection sont fournis. En participant, chacun·e accepte la responsabilité de toute réaction indésirable liée au contact avec l’urushi. Si vous avez déjà réagi à la laque, à la mangue ou à la noix de cajou (plantes apparentées), merci de nous le signaler avant de réserver.</p></details>
 <details><summary>Entretenir sa pièce à la maison</summary><p>L’urushi est une matière vivante qui a besoin de temps pour durcir. Laissez votre pièce dans sa boîte au moins une semaine dans un endroit chaud et humide, puis gardez-la comme objet décoratif pendant deux à trois mois avant de l’utiliser à table. Ensuite : pas de lave-vaisselle, pas de micro-ondes, pas de trempage — lavez délicatement à la main et séchez avec un chiffon doux. Les consignes d’entretien complètes vous sont remises à la fin de l’atelier.</p></details>
 <details><summary>Âge</summary><p>À partir de 12 ans. Les 12–15 ans doivent être accompagnés d’un adulte participant.</p></details>
 <details><summary>Annulation</summary><p>Annulation gratuite jusqu’à 24 heures avant la séance. Au-delà, la place n’est pas remboursable mais peut être cédée à une autre personne. Si nous devons annuler, vous êtes intégralement remboursé·e. Les réservations effectuées via d’autres plateformes sont soumises aux conditions d’annulation de ces plateformes.</p></details>
-<details><summary>Séances privées &amp; groupes</summary><p>Chaque séance accueille quatre personnes au maximum. Réservez les quatre places d’une séance ouverte pour un atelier privé, ou <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20groupe">contactez-nous</a> pour un groupe plus nombreux ou d’autres dates et horaires.</p></details>
+<details><summary>Séances privées &amp; groupes</summary><p>Chaque séance accueille quatre personnes au maximum. Réservez les quatre places d’une séance ouverte pour un atelier privé, ou <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20groupe">contactez-nous</a> pour un groupe plus nombreux ou d’autres dates et horaires.</p></details>
 
 <h2 id="location">Lieu</h2>
 {% include mendtokyo/location.html lang="fr" %}
 
-<p class="small" style="margin-top:2em;">Mendtokyo est une collaboration entre l’artiste kintsugi Lynh Ko et Three Space Tokyo.</p>
+<p class="small" style="margin-top:2em;">MendTokyo est une collaboration entre l’artiste kintsugi Lynh Ko et Three Space Tokyo.</p>
 
 </div>

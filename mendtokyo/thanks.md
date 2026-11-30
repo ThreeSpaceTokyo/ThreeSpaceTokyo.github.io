@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Mendtokyo — Thank you"
+title: "MendTokyo — Thank you"
 author_profile: false
 permalink: /mendtokyo/thanks/
 sitemap: false

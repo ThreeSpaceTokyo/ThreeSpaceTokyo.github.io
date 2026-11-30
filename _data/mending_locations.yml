@@ -1,4 +1,4 @@
-# Venues for the Mendtokyo workshop. Keys are used in _data/mending_sessions.yml (location:).
+# Venues for the MendTokyo workshop. Keys are used in _data/mending_sessions.yml (location:).
 asakusabashi:
   name: "Three Space Tokyo"
   area: "Asakusabashi"

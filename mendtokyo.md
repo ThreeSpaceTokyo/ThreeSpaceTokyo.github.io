@@ -1,12 +1,12 @@
 ---
 layout: single
-title: "Mendtokyo — Kintsugi Workshop"
+title: "MendTokyo — Kintsugi Workshop"
 author_profile: false
 permalink: /mendtokyo/
 toc: false
 toc_sticky: false
 classes: wide
-excerpt: "Mendtokyo — a small-group, English-speaking kintsugi workshop in Asakusabashi, Tokyo. Two hours with natural urushi and real gold; finish an antique piece and take it home."
+excerpt: "MendTokyo — a small-group, English-speaking kintsugi workshop in Asakusabashi, Tokyo. Two hours with natural urushi and real gold; finish an antique piece and take it home."
 header:
   og_image: /assets/mending/hero-plate.jpg
 ---
@@ -67,22 +67,22 @@ header:
 
 {% include mendtokyo/sessions.html lang="en" %}
 
-<p class="small">Payment is by card through Square at the time of booking. Can’t find a date that works? <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20-%20other%20dates">Write to us</a>.</p>
+<p class="small">Payment is by card through Square at the time of booking. Can’t find a date that works? <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20other%20dates">Write to us</a>.</p>
 
 <h2>Good to know</h2>
 <details><summary>What is included?</summary><p>One antique vessel prepared for you, all materials including natural urushi and real gold, tools, apron, arm covers and gloves, and protective packaging with aftercare instructions.</p></details>
-<details><summary>Which language is the workshop in?</summary><p>The workshop is held in English. Sessions in French, Japanese or Vietnamese can be arranged — please <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20-%20language">contact us</a> before booking.</p></details>
+<details><summary>Which language is the workshop in?</summary><p>The workshop is held in English. Sessions in French, Japanese or Vietnamese can be arranged — please <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20language">contact us</a> before booking.</p></details>
 <details><summary>What should I bring?</summary><p>Nothing is required — aprons, arm covers and gloves are provided. Wear clothes you don’t mind getting a spot of lacquer on. If you use glasses for close-up work, do bring them: you will be drawing very fine lines.</p></details>
 <details><summary>Can I bring my own broken piece?</summary><p>Not in this format — a full traditional repair takes several weeks of curing between layers, so each guest works on a vessel we prepare in advance. If you would like a personal piece repaired, <a href="mailto:threespacetokyo@gmail.com?subject=Kintsugi%20repair%20enquiry">get in touch</a> and we can discuss it separately.</p></details>
 <details><summary>A note on urushi</summary><p>This workshop uses real Japanese urushi lacquer, a natural tree sap which may cause skin irritation or an allergic reaction in some people before it has cured. Protective gloves, arm covers and aprons are provided. By taking part, participants accept responsibility for any adverse reaction resulting from contact with urushi. If you have reacted to lacquer, mango or cashew (related plants) in the past, please tell us before booking.</p></details>
 <details><summary>Caring for your piece at home</summary><p>Urushi is a living material and needs time to cure. Leave your piece in its box for at least a week somewhere warm and humid, then enjoy it as a decorative piece for two to three months before using it as tableware. After that: no dishwasher, no microwave, no soaking — wash gently by hand and dry with a soft cloth. You receive full aftercare instructions at the end of the workshop.</p></details>
 <details><summary>Age</summary><p>Guests must be 12 or older. Guests aged 12–15 should be accompanied by a participating adult.</p></details>
 <details><summary>Cancellations</summary><p>Free cancellation up to 24 hours before the session. After that the seat is non-refundable, but you may transfer it to someone else. If we have to cancel, you receive a full refund. Bookings made through other platforms are subject to that platform’s cancellation policy.</p></details>
-<details><summary>Private sessions &amp; larger groups</summary><p>Each session takes a maximum of four guests. Book all four seats of an open session for a private workshop, or <a href="mailto:threespacetokyo@gmail.com?subject=Mendtokyo%20group%20booking">contact us</a> for groups larger than four or for other dates and times.</p></details>
+<details><summary>Private sessions &amp; larger groups</summary><p>Each session takes a maximum of four guests. Book all four seats of an open session for a private workshop, or <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20group%20booking">contact us</a> for groups larger than four or for other dates and times.</p></details>
 
 <h2 id="location">Location</h2>
 {% include mendtokyo/location.html lang="en" %}
 
-<p class="small" style="margin-top:2em;">Mendtokyo is a collaboration between kintsugi artist Lynh Ko and Three Space Tokyo.</p>
+<p class="small" style="margin-top:2em;">MendTokyo is a collaboration between kintsugi artist Lynh Ko and Three Space Tokyo.</p>
 
 </div>

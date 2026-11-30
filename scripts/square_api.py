@@ -1,4 +1,4 @@
-"""Minimal Square API client (stdlib only) for the Mendtokyo workshop.
+"""Minimal Square API client (stdlib only) for the MendTokyo workshop.
 
 Used by sync_sessions.py (read remaining stock -> sold-out status) and
 create_square_links.py (create one catalog item + payment link per session).

@@ -9,7 +9,7 @@ toc_sticky: true
 
 ## Ongoing
 
-### Mendtokyo — Kintsugi Workshop
+### MendTokyo — Kintsugi Workshop
 **Schedule:** See upcoming dates on the workshop page (sessions 10:00–12:00 or 14:00–16:00)  
 **Instagram:** [@mendtokyo](https://www.instagram.com/mendtokyo)  
 **Led by:** Lynh Ko ([@lynh.ko](https://www.instagram.com/lynh.ko/))  

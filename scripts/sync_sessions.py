@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate _data/mending_sessions.yml from the Mendtokyo schedule Google Sheet.
+"""Regenerate _data/mending_sessions.yml from the MendTokyo schedule Google Sheet.
 
 Usage: sync_sessions.py <csv_url> [output_path]
 Sheet columns: date, time, location, square_link, channel, note
@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 TOKYO = ZoneInfo("Asia/Tokyo")
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-HEADER = """# Upcoming sessions for the Mendtokyo kintsugi workshop (/mendtokyo/).
+HEADER = """# Upcoming sessions for the MendTokyo kintsugi workshop (/mendtokyo/).
 #
 # GENERATED FILE - do not edit by hand. Source: Aya's Google Sheet; a GitHub Action
 # (.github/workflows/sync-sessions.yml) rewrites this file every hour.
