@@ -28,7 +28,7 @@ header:
   <div><b>Price</b>¥20,000 per person</div>
   <div><b>Level</b>Beginners welcome</div>
   <div><b>Age</b>12 and over</div>
-  <div><b>Language</b>English<br><span class="small">French, Japanese or Vietnamese on request</span></div>
+  <div><b>Language</b>English<br><span class="small">French or Japanese on request</span></div>
 </div>
 
 <h2>About kintsugi</h2>
@@ -41,7 +41,7 @@ header:
 </div>
 
 <h2>What you will do</h2>
-<p>A traditional kintsugi repair unfolds over weeks. Before each workshop, Lynh sources the vessels and completes the earlier stages of the repair, so that during the session you can carry out the final, most rewarding step yourself.</p>
+<p>A traditional kintsugi repair unfolds over weeks. Before each workshop, your teacher sources the vessels and completes the earlier stages of the repair, so that during the session you can carry out the final, most rewarding step yourself.</p>
 <ol class="steps">
   <li><strong>Discover the process.</strong> A short introduction to kintsugi, urushi and the stages of a traditional repair.</li>
   <li><strong>Choose your vessel.</strong> Each guest works on an antique dish or cup whose crack has already been filled and prepared.</li>
@@ -53,15 +53,6 @@ header:
 
 {% include mendtokyo/gallery.html %}
 
-<h2>Your teacher</h2>
-<div class="teacher">
-  <img src="/assets/mending/linh-portrait.jpg" alt="Lynh Ko, kintsugi artist">
-  <div>
-    <p><strong>Lynh Ko</strong> · <a href="https://www.instagram.com/lynh.ko/" target="_blank" rel="noopener">@lynh.ko</a></p>
-    <p>Lynh Ko is a kintsugi artist and tea ceremony practitioner based in Tokyo. Her small-group kintsugi workshops, taught in English and French, explore the deep focus that emerges through making: slow hands, quiet mind. Through traditional urushi techniques, she invites participants to experience kintsugi not only as a craft, but as a practice of giving full attention to the process.</p>
-  </div>
-</div>
-
 <h2 id="sessions">Upcoming sessions</h2>
 <p>Sessions are <strong>10:00–12:00</strong> or <strong>14:00–16:00</strong> on the dates below, with a maximum of four guests each. Private sessions and other dates are available on request.</p>
 
@@ -71,7 +62,7 @@ header:
 
 <h2>Good to know</h2>
 <details><summary>What is included?</summary><p>One antique vessel prepared for you, all materials including natural urushi and real gold, tools, apron, arm covers and gloves, and protective packaging with aftercare instructions.</p></details>
-<details><summary>Which language is the workshop in?</summary><p>The workshop is held in English. Sessions in French, Japanese or Vietnamese can be arranged — please <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20language">contact us</a> before booking.</p></details>
+<details><summary>Which language is the workshop in?</summary><p>The workshop is held in English. Sessions in French or Japanese can be arranged — please <a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20language">contact us</a> before booking.</p></details>
 <details><summary>What should I bring?</summary><p>Nothing is required — aprons, arm covers and gloves are provided. Wear clothes you don’t mind getting a spot of lacquer on. If you use glasses for close-up work, do bring them: you will be drawing very fine lines.</p></details>
 <details><summary>Can I bring my own broken piece?</summary><p>Not in this format — a full traditional repair takes several weeks of curing between layers, so each guest works on a vessel we prepare in advance. If you would like a personal piece repaired, <a href="mailto:threespacetokyo@gmail.com?subject=Kintsugi%20repair%20enquiry">get in touch</a> and we can discuss it separately.</p></details>
 <details><summary>A note on urushi</summary><p>This workshop uses real Japanese urushi lacquer, a natural tree sap which may cause skin irritation or an allergic reaction in some people before it has cured. Protective gloves, arm covers and aprons are provided. By taking part, participants accept responsibility for any adverse reaction resulting from contact with urushi. If you have reacted to lacquer, mango or cashew (related plants) in the past, please tell us before booking.</p></details>
@@ -82,7 +73,5 @@ header:
 
 <h2 id="location">Location</h2>
 {% include mendtokyo/location.html lang="en" %}
-
-<p class="small" style="margin-top:2em;">MendTokyo is a collaboration between kintsugi artist Lynh Ko and Three Space Tokyo.</p>
 
 </div>

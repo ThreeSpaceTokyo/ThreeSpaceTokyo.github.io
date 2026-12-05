@@ -41,16 +41,6 @@ classes: wide
   </ul>
   <p><a class="btn-line" href="/mendtokyo/ja/">ワークショップのページへ戻る</a></p>
 </div>
-<div data-lang="vi" hidden>
-  <h2>Cảm ơn bạn — chỗ của bạn đã được đặt.</h2>
-  <p class="lead">Square đã gửi biên lai qua email. Tiếp theo:</p>
-  <ul>
-    <li><strong>Thời gian &amp; địa điểm:</strong> <span class="when"></span> tại Three Space Tokyo, 3-6-6 Asakusabashi, Taito-ku, Tokyo — khoảng 6 phút đi bộ từ ga Asakusabashi (JR Sobu / Toei Asakusa, lối ra A4). Vui lòng đến sớm 5–10 phút.</li>
-    <li><strong>Mang theo:</strong> không cần gì; tạp dề, ống tay và găng tay có sẵn. Mặc đồ không ngại dính sơn và mang kính nếu bạn dùng kính để nhìn gần.</li>
-    <li><strong>Thay đổi:</strong> hủy miễn phí đến 24 giờ trước buổi học; sau đó không hoàn tiền nhưng có thể chuyển cho người khác. Email <a href="mailto:threespacetokyo@gmail.com">threespacetokyo@gmail.com</a>.</li>
-  </ul>
-  <p><a class="btn-line" href="/mendtokyo/vi/">Quay lại trang workshop</a></p>
-</div>
 <script>
 (function(){
   var q = new URLSearchParams(location.search), lang = q.get("lang") || "en";
@@ -59,7 +49,7 @@ classes: wide
   var d = q.get("d"), t = q.get("t") || "";
   if (d) {
     var dt = new Date(d + "T00:00:00+09:00");
-    var loc = {en:"en-GB", fr:"fr-FR", ja:"ja-JP", vi:"vi-VN"}[lang];
+    var loc = {en:"en-GB", fr:"fr-FR", ja:"ja-JP"}[lang];
     var txt = dt.toLocaleDateString(loc, {weekday:"short", day:"numeric", month:"short", year:"numeric", timeZone:"Asia/Tokyo"}) + (t ? " · " + t : "");
     document.querySelectorAll(".when").forEach(function(el){ el.textContent = txt; });
   }

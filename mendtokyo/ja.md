@@ -29,7 +29,7 @@ header:
   <div><b>料金</b>お一人 20,000円</div>
   <div><b>レベル</b>初心者歓迎</div>
   <div><b>年齢</b>12歳以上</div>
-  <div><b>言語</b>英語<br><span class="small">日本語・フランス語・ベトナム語はご相談ください</span></div>
+  <div><b>言語</b>英語<br><span class="small">日本語・フランス語はご相談ください</span></div>
 </div>
 
 <h2>金継ぎについて</h2>
@@ -42,7 +42,7 @@ header:
 </div>
 
 <h2>当日の流れ</h2>
-<p>伝統的な金継ぎは、何週間もかけて進める作業です。講師のLynhが事前に器を選び、繕いの前半の工程を終えておきますので、当日は最後の、いちばん楽しい仕上げの工程をご自身で行っていただきます。</p>
+<p>伝統的な金継ぎは、何週間もかけて進める作業です。講師が事前に器を選び、繕いの前半の工程を終えておきますので、当日は最後の、いちばん楽しい仕上げの工程をご自身で行っていただきます。</p>
 <ol class="steps">
   <li><strong>金継ぎを知る。</strong> 金継ぎと漆、伝統的な修復の工程についての短い紹介。</li>
   <li><strong>器を選ぶ。</strong> ひびをすでに埋めて整えてある古い小皿や猪口の中から、お一人一点を選びます。</li>
@@ -54,15 +54,6 @@ header:
 
 {% include mendtokyo/gallery.html %}
 
-<h2>講師</h2>
-<div class="teacher">
-  <img src="/assets/mending/linh-portrait.jpg" alt="金継ぎ作家 Lynh Ko">
-  <div>
-    <p><strong>Lynh Ko</strong> · <a href="https://www.instagram.com/lynh.ko/" target="_blank" rel="noopener">@lynh.ko</a></p>
-    <p>Lynh Ko（リン・コー）は東京を拠点とする金継ぎ作家で、茶道も学んでいます。英語とフランス語で行う少人数のワークショップでは、つくることを通して生まれる深い集中——ゆっくりとした手、静かな心——を大切にしています。伝統的な漆の技法を通して、金継ぎを工芸としてだけでなく、目の前の工程にまるごと注意を向ける実践として体験していただきます。</p>
-  </div>
-</div>
-
 <h2 id="sessions">今後の日程</h2>
 <p>各回 <strong>10:00–12:00</strong> または <strong>14:00–16:00</strong>、定員4名です。貸切開催やその他の日程はご相談ください。</p>
 
@@ -72,7 +63,7 @@ header:
 
 <h2>ご参加にあたって</h2>
 <details><summary>料金に含まれるもの</summary><p>お一人一点の下準備済みの古い器、天然漆と本金を含むすべての材料、道具、エプロン・アームカバー・手袋、お手入れ説明書付きの保護箱。</p></details>
-<details><summary>何語で行われますか？</summary><p>基本は英語で進行します。日本語、フランス語、ベトナム語での開催もご相談に応じますので、ご予約前に<a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20%E8%A8%80%E8%AA%9E">ご連絡ください</a>。</p></details>
+<details><summary>何語で行われますか？</summary><p>基本は英語で進行します。日本語、フランス語での開催もご相談に応じますので、ご予約前に<a href="mailto:threespacetokyo@gmail.com?subject=MendTokyo%20-%20%E8%A8%80%E8%AA%9E">ご連絡ください</a>。</p></details>
 <details><summary>持ち物はありますか？</summary><p>特にありません。エプロン、アームカバー、手袋はこちらでご用意します。漆が少し付いても気にならない服装でお越しください。細かい線を描きますので、手元を見る際に眼鏡をお使いの方はぜひお持ちください。</p></details>
 <details><summary>自分の割れた器を持ち込めますか？</summary><p>このワークショップではお受けしていません。本格的な金継ぎは層ごとに乾かす時間が必要で数週間かかるため、事前に準備した器で行います。ご自身の器の修復をご希望の場合は、別途<a href="mailto:threespacetokyo@gmail.com?subject=%E9%87%91%E7%B6%99%E3%81%8E%E4%BF%AE%E5%BE%A9%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">ご相談ください</a>。</p></details>
 <details><summary>漆についてのご注意</summary><p>本ワークショップでは本物の日本の漆を使います。漆は天然の樹液で、乾く前に触れると、体質によってはかぶれやアレルギー反応を起こすことがあります。保護用の手袋、アームカバー、エプロンをご用意しています。ご参加にあたっては、漆との接触による反応について参加者ご自身の責任となることをご了承ください。過去に漆やマンゴー、カシューナッツ（同じ仲間の植物）で反応が出たことのある方は、ご予約前にお知らせください。</p></details>
@@ -83,7 +74,5 @@ header:
 
 <h2 id="location">アクセス</h2>
 {% include mendtokyo/location.html lang="ja" %}
-
-<p class="small" style="margin-top:2em;">MendTokyoは、金継ぎ作家Lynh KoとThree Space Tokyoの共同企画です。</p>
 
 </div>

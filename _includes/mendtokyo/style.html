@@ -32,12 +32,32 @@
 .mending .pill.few { background:#fdf0d5; color:#8a5a00; }
 .mending .pill.soldout, .mending .pill.cancelled { background:#eee; color:#888; }
 .mending .book { font-size:.85em; padding:.35em .9em; }
+.mending .cal .month { margin:0 0 2em; }
+.mending .cal h3 { margin:0 0 .5em; font-size:1.05em; letter-spacing:.02em; }
+.mending .grid7 { display:grid; grid-template-columns:repeat(7,1fr); gap:3px; }
+.mending .grid7 .wd { font-size:.72em; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); text-align:center; padding:.3em 0; }
+.mending .grid7 .day { min-height:5.2em; border:1px solid var(--line); border-radius:3px; padding:.25em .3em; background:#fff; }
+.mending .grid7 .day.empty { border:none; background:none; }
+.mending .grid7 .day.past { background:#faf8f4; color:#bbb; }
+.mending .grid7 .day.today .num { font-weight:700; color:var(--gold); }
+.mending .grid7 .num { display:block; font-size:.78em; color:var(--muted); margin-bottom:.25em; }
+.mending .grid7 .day.has { border-color:#e3d4ae; background:#fffdf7; }
+.mending .chip { display:block; margin:.2em 0; padding:.3em .4em; border-radius:3px; background:var(--gold); color:#fff !important; text-decoration:none; line-height:1.25; text-align:center; }
+.mending .chip:hover { background:#a07f32; }
+.mending .chip b { display:block; font-size:.78em; font-weight:600; white-space:nowrap; }
+.mending .chip small { display:block; font-size:.68em; opacity:.92; }
+.mending .chip.few { background:#c9962e; }
+.mending .chip.soldout { background:#ececec; color:#999 !important; cursor:default; }
+.mending .agenda { display:none; list-style:none; padding:0; margin:0; }
+.mending .agenda li { display:flex; flex-wrap:wrap; align-items:center; gap:.5em 1em; padding:.6em 0; border-bottom:1px solid var(--line); }
+.mending .agenda .d { min-width:7.5em; font-weight:600; }
+.mending .agenda .chips { display:flex; gap:.5em; flex-wrap:wrap; }
+.mending .agenda .chip { display:inline-block; margin:0; min-width:7em; }
+.mending .agenda .note { flex-basis:100%; }
+@media (max-width:600px){ .mending .grid7 { display:none; } .mending .agenda { display:block; } }
 .mending .map { aspect-ratio:16/9; width:100%; border:0; border-radius:3px; }
 .mending details { border-bottom:1px solid var(--line); padding:.6em 0; }
 .mending summary { cursor:pointer; font-weight:600; }
-.mending .teacher { display:grid; grid-template-columns:200px 1fr; gap:1.5em; align-items:start; }
-.mending .teacher img { width:100%; border-radius:3px; }
-@media (max-width:600px){ .mending .teacher { grid-template-columns:1fr; } .mending .teacher img { max-width:260px; } }
 .mending .small { font-size:.85em; color:var(--muted); }
 .mending .langbar { font-size:.85em; color:var(--muted); margin:0 0 1.2em; }
 .mending .langbar a { margin-right:.9em; }

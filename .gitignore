@@ -36,3 +36,4 @@ scripts/__pycache__/
 scripts/create_square_links.py
 _data/mending_square_links.json
 _mending.md.old
+_to_delete/
