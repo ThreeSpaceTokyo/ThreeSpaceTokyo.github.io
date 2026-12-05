@@ -32,8 +32,12 @@
 .mending .pill.few { background:#fdf0d5; color:#8a5a00; }
 .mending .pill.soldout, .mending .pill.cancelled { background:#eee; color:#888; }
 .mending .book { font-size:.85em; padding:.35em .9em; }
-.mending .cal .month { margin:0 0 2em; }
-.mending .cal h3 { margin:0 0 .5em; font-size:1.05em; letter-spacing:.02em; }
+.mending .calnav { display:flex; align-items:center; justify-content:space-between; margin:0 0 .6em; }
+.mending .calnav h3 { margin:0; font-size:1.05em; letter-spacing:.02em; }
+.mending .calnav button { background:none; border:1px solid var(--line); color:var(--gold); width:2.2em; height:2.2em; border-radius:50%; font-size:1.2em; line-height:1; cursor:pointer; }
+.mending .calnav button:hover:not([disabled]) { border-color:var(--gold); }
+.mending .calnav button[disabled] { color:#ccc; cursor:default; }
+.mending .nomonth { margin:.8em 0 0; }
 .mending .grid7 { display:grid; grid-template-columns:repeat(7,1fr); gap:3px; }
 .mending .grid7 .wd { font-size:.72em; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); text-align:center; padding:.3em 0; }
 .mending .grid7 .day { min-height:5.2em; border:1px solid var(--line); border-radius:3px; padding:.25em .3em; background:#fff; }
