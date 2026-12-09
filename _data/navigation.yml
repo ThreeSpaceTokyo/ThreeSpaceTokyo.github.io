@@ -1,11 +1,9 @@
 # main links
 main:
   - title: "About"
-    url: https://threespacetokyo.github.io/
+    url: /about/
   - title: "Exhibitions"
     url: /exhibitions/
-  - title: "Open Call"
-    url: /opencall/
   - title: "Workshops"
     url: /workshops/
   - title: "MendTokyo"
