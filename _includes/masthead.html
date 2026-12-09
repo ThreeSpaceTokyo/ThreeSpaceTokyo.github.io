@@ -13,6 +13,11 @@
           {{ site.masthead_title | default: site.title }}
           {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle }}</span>{% endif %}
         </a>
+        {% if page.lang == "ja" %}
+        <span class="lang-switch"><a class="lang-switch__btn" href="{{ alt_url | relative_url }}" lang="en" hreflang="en">EN</a><span class="lang-switch__btn lang-switch__btn--current" lang="ja">日本語</span></span>
+        {% else %}
+        <span class="lang-switch"><span class="lang-switch__btn lang-switch__btn--current" lang="en">EN</span><a class="lang-switch__btn" href="{{ alt_url | relative_url }}" lang="ja" hreflang="ja">日本語</a></span>
+        {% endif %}
         <ul class="visible-links">
           {%- for link in nav_links -%}
             <li class="masthead__menu-item">
@@ -23,7 +28,6 @@
               >{{ link.title }}</a>
             </li>
           {%- endfor -%}
-          <li class="masthead__menu-item masthead__menu-item--lang"><a href="{{ alt_url | relative_url }}" lang="{{ alt_lang }}" title="{{ alt_title }}">{{ alt_label }}</a></li>
         </ul>
         {% if site.search == true %}
         <button class="search__toggle" type="button">

@@ -8,6 +8,9 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
-/* language switch in the top menu */
-.masthead__menu-item--lang a { opacity: .75; }
-.masthead__menu-item--lang a:hover { opacity: 1; }
+/* language switch next to the site title */
+.lang-switch { display: inline-flex; gap: 0.3em; align-self: center; margin: 0 1em 0 0.25em; white-space: nowrap; }
+.lang-switch__btn { display: inline-block; font-size: 0.65em; line-height: 1; padding: 0.35em 0.55em; border-radius: 3px; text-decoration: none; letter-spacing: 0.02em; }
+a.lang-switch__btn { background: #8a8a8a; color: #fff; border: 1px solid #8a8a8a; }
+a.lang-switch__btn:hover { background: #666; border-color: #666; color: #fff; text-decoration: none; }
+.lang-switch__btn--current { color: #8a8a8a; background: transparent; border: 1px solid #bbb; }
