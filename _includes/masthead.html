@@ -1,18 +1,20 @@
 {% capture logo_path %}{{ site.logo }}{% endcapture %}
+{% include lang-alt.html %}
+{% if page.lang == "ja" %}{% assign nav_links = site.data.navigation.ja %}{% else %}{% assign nav_links = site.data.navigation.main %}{% endif %}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         {% unless logo_path == empty %}
-          <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
+          <a class="site-logo" href="{{ home_url | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
         {% endunless %}
-        <a class="site-title" href="{{ '/' | relative_url }}">
+        <a class="site-title" href="{{ home_url | relative_url }}">
           {{ site.masthead_title | default: site.title }}
           {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle }}</span>{% endif %}
         </a>
         <ul class="visible-links">
-          {%- for link in site.data.navigation.main -%}
+          {%- for link in nav_links -%}
             <li class="masthead__menu-item">
               <a
                 href="{{ link.url | relative_url }}"
@@ -21,6 +23,7 @@
               >{{ link.title }}</a>
             </li>
           {%- endfor -%}
+          <li class="masthead__menu-item masthead__menu-item--lang"><a href="{{ alt_url | relative_url }}" lang="{{ alt_lang }}" title="{{ alt_title }}">{{ alt_label }}</a></li>
         </ul>
         {% if site.search == true %}
         <button class="search__toggle" type="button">

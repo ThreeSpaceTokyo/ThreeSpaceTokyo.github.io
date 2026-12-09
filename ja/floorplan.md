@@ -1,0 +1,45 @@
+---
+layout: single
+title: "フロアプラン"
+author_profile: false
+permalink: /ja/floorplan/
+lang: ja
+toc: true
+toc_sticky: true
+---
+
+Three Space Tokyoは、1963年に建てられた小さな3階建ての倉庫を使用しており、延床面積は約65 m²です。各階は一本の階段でつながれ、それぞれが独立した部屋になっています。ガラス戸で通りに面した1階のギャラリー、棚に囲まれた2階、静かな最上階。1フロアのみ、または3フロアすべてをお使いいただけます。
+
+<a href="/assets/floorplan/floorplan-sketch.png?full" target="_blank" rel="noopener"><img src="/assets/floorplan/floorplan-sketch.png" alt="Three Space Tokyo フロアプラン（1階〜3階）" style="max-width:100%;"></a>
+
+*縮尺は正確ではありません。参考用です。床面積は建物登記に基づきます。[フロアプラン（PDF）をダウンロード](/assets/floorplan/three-space-tokyo-floor-plan.pdf)*
+
+| 階 | 床面積 | 天井高 |
+|---|---|---|
+| 1F | 23.6 m² | 211.5 cm |
+| 2F | 24.04 m² | 計測予定 |
+| 3F | 17.55 m² | 計測予定 |
+
+## 1階
+
+メインギャラリーは幅3.5 mのガラス引き戸で通りに直接面しており、室内全体が外から見えます。奥行きは約7.4 m。白い壁、コンクリートの床、ライティングレールを備え、壁沿いに黒い階段が上階へと続きます。奥の部屋にトイレと流しがあります。
+
+<a href="/assets/floorplan/1f.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/1f.jpg" alt="通りから見た1階" style="max-width:100%;"></a>
+
+*撮影：[@takumy_kikuty](https://www.instagram.com/takumy_kikuty/)、Lina Teufel「THREE PIECES OF STEEL」展にて*
+
+## 2階
+
+コンクリート打ち放しの壁と緑色に塗られた床を持つ、工房のような空間です。奥の窓から光が入ります。三方の壁に沿って木製の収納棚があり、展示に使うことも、必要に応じて片付けることもできます。階段は手すりの奥、部屋の一端に上がってきます。さらに階段が3階へと続きます。
+
+<a href="/assets/floorplan/2f-a.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-a.jpg" alt="2階の棚と窓" style="max-width:100%;"></a>
+
+<a href="/assets/floorplan/2f-b.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-b.jpg" alt="階段側から見た2階" style="max-width:60%;"></a>
+
+## 3階
+
+建物の中で最も静かな部屋です。白い壁と木の腰板、暗い色の床を持つ小さな閉じた空間で、映像や音、親密な作品の展示のほか、トークや小規模なイベントにも適しています。隣に収納スペースがあります。
+
+<a href="/assets/floorplan/3f.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/3f.jpg" alt="映像インスタレーション中の3階" style="max-width:60%;"></a>
+
+*Suzanne Mooney「SPECTRAL LANDSCAPES」展にて撮影*

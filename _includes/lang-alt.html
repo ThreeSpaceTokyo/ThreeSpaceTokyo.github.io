@@ -1,0 +1,18 @@
+{% comment %}
+Computes the URL of the same page in the other language.
+English pages live at /..., Japanese pages at /ja/... (MendTokyo keeps /mendtokyo/ja/).
+A page can override with front matter: alt_url: /some/path/
+{% endcomment %}
+{% if page.lang == "ja" %}
+  {% assign home_url = "/ja/" %}
+  {% assign alt_lang = "en" %}{% assign alt_label = "English" %}{% assign alt_title = "English" %}
+  {% if page.alt_url %}{% assign alt_url = page.alt_url %}
+  {% elsif page.url == "/mendtokyo/ja/" %}{% assign alt_url = "/mendtokyo/" %}
+  {% else %}{% assign alt_url = page.url | remove_first: "/ja" %}{% if alt_url == "" %}{% assign alt_url = "/" %}{% endif %}{% endif %}
+{% else %}
+  {% assign home_url = "/" %}
+  {% assign alt_lang = "ja" %}{% assign alt_label = "日本語" %}{% assign alt_title = "日本語" %}
+  {% if page.alt_url %}{% assign alt_url = page.alt_url %}
+  {% elsif page.url == "/mendtokyo/" or page.url == "/mendtokyo/fr/" %}{% assign alt_url = "/mendtokyo/ja/" %}
+  {% else %}{% assign alt_url = page.url | prepend: "/ja" %}{% endif %}
+{% endif %}

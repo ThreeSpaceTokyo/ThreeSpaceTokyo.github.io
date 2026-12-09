@@ -10,6 +10,19 @@ main:
     url: /mendtokyo/
   - title: "Works for Purchase"
     url: /works/
+
+# Japanese menu (pages under /ja/)
+ja:
+  - title: "概要"
+    url: /ja/about/
+  - title: "展覧会"
+    url: /ja/exhibitions/
+  - title: "ワークショップ"
+    url: /ja/workshops/
+  - title: "MendTokyo"
+    url: /mendtokyo/ja/
+  - title: "作品販売"
+    url: /ja/works/
   
   
   #- title: "Quick-Start Guide"

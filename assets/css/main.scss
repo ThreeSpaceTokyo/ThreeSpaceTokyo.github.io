@@ -7,3 +7,7 @@ search: false
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+/* language switch in the top menu */
+.masthead__menu-item--lang a { opacity: .75; }
+.masthead__menu-item--lang a:hover { opacity: 1; }
