@@ -14,14 +14,14 @@ Three Space Tokyoは、東京・浅草橋にあるアーティスト・ランの
 
 ## アクセス
 
+<iframe class="about-map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3-6-6+Asakusabashi,+Taito-ku,+Tokyo+111-0053&output=embed" title="Three Space Tokyo"></iframe>
+
 **Three Space Tokyo**  
 〒111-0053 東京都台東区浅草橋3-6-6
 
 **浅草橋駅**（JR総武線・都営浅草線、A4出口）から徒歩約6分。秋葉原から総武線で1駅です。
 
 [Googleマップで開く](https://maps.app.goo.gl/4ShWV12RVVhVmNTi6){: target="_blank" rel="noopener"}
-
-<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3-6-6+Asakusabashi,+Taito-ku,+Tokyo+111-0053&output=embed" title="Three Space Tokyo" style="width:100%;height:320px;border:0;margin:0.5em 0 1em;"></iframe>
 
 メール：[threespacetokyo@gmail.com](mailto:threespacetokyo@gmail.com)  
 Instagram：[@threespacetokyo](https://www.instagram.com/threespacetokyo/)

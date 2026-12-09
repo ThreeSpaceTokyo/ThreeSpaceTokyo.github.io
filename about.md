@@ -13,14 +13,14 @@ Three Space Tokyo is an artist-run conceptual gallery and experimental space in 
 
 ## Find Us
 
+<iframe class="about-map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3-6-6+Asakusabashi,+Taito-ku,+Tokyo+111-0053&output=embed" title="Three Space Tokyo"></iframe>
+
 **Three Space Tokyo**  
 3-6-6 Asakusabashi, Taito-ku, Tokyo 111-0053
 
 About 6 minutes on foot from **Asakusabashi Station** (JR Sobu Line / Toei Asakusa Line, exit A4). From Akihabara it is one stop on the Sobu Line.
 
 [Open in Google Maps](https://maps.app.goo.gl/4ShWV12RVVhVmNTi6){: target="_blank" rel="noopener"}
-
-<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3-6-6+Asakusabashi,+Taito-ku,+Tokyo+111-0053&output=embed" title="Three Space Tokyo" style="width:100%;height:320px;border:0;margin:0.5em 0 1em;"></iframe>
 
 Email: [threespacetokyo@gmail.com](mailto:threespacetokyo@gmail.com)  
 Instagram: [@threespacetokyo](https://www.instagram.com/threespacetokyo/)

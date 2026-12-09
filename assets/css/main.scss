@@ -17,3 +17,7 @@ search: false
 .greedy-nav .lang-switch__btn--current { background: #8a8a8a; color: #fff; border: 1px solid #8a8a8a; }
 .greedy-nav a.lang-switch__btn { color: #8a8a8a; background: transparent; border: 1px solid #bbb; }
 .greedy-nav a.lang-switch__btn:hover { color: #555; border-color: #888; background: #f3f3f3; text-decoration: none; }
+
+/* About page: small map floated right of the address */
+.about-map { float: right; width: 45%; max-width: 360px; aspect-ratio: 4/3; border: 0; border-radius: 3px; margin: 0 0 1em 1.5em; }
+@media (max-width: 600px) { .about-map { float: none; width: 100%; max-width: none; margin: 0.5em 0 1em; } }
