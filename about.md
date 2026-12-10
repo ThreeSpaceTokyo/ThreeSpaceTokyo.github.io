@@ -49,4 +49,4 @@ Three Space Tokyo is a space to create and connect across disciplines and cultur
 
 ## Support Us
 
-Three Space Tokyo runs on the time, skills, and resources of a small team, and on the goodwill of the artists and visitors who spend time here. We have been prioritizing experimentation and connection over profit, and we would like to keep it this way. If you would like to support us, you can [make a contribution here](https://square.link/u/JQCevzvo). Any amount is appreciated, and so is simply coming back and sharing interesting ideas with us and with others.
+Three Space Tokyo runs on the time, skills, and resources of a small team, and on the goodwill of the artists and visitors who spend time here. We have been prioritizing experimentation and connection over profit, and we would like to keep it this way. If you would like to support us, you can [make a contribution here](https://square.link/u/QOUHciYw). Any amount is appreciated, and so is simply coming back and sharing interesting ideas with us and with others.
