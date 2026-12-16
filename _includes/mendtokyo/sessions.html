@@ -20,13 +20,13 @@
     <td>{{ d }}{% if s.note %}<span class="note">{{ s.note }}</span>{% endif %}</td>
     <td>{{ s.time }}</td>
     <td>{% if s.status == "soldout" %}<span class="pill soldout">{{ t_soldout }}</span>{% elsif s.seats %}{{ s.seats }} {{ t_left }}{% else %}—{% endif %}</td>
-    <td>{% if s.status == "soldout" %}<span class="pill soldout">{{ t_soldout }}</span>{% elsif s.link != "" %}<a class="btn-gold book" href="{{ s.link }}" target="_blank" rel="noopener">{{ t_book }}</a>{% elsif site.data.mending_config.book_url != "" %}<a class="btn-gold book" href="{{ site.data.mending_config.book_url }}/book?date={{ d }}&time={{ s.time | url_encode }}&lang={{ L }}" rel="noopener">{{ t_book }}</a>{% else %}<a class="btn-gold book" href="mailto:threespacetokyo@gmail.com?subject={{ mail_subj }}%20{{ d }}%20{{ s.time | url_encode }}">{{ t_mail }}</a>{% endif %}</td>
+    <td>{% if s.status == "soldout" %}<span class="pill soldout">{{ t_soldout }}</span>{% elsif s.link != "" %}<a class="btn-gold book" href="{{ s.link }}" target="_blank" rel="noopener">{{ t_book }}</a>{% elsif site.data.mending_config.book_url != "" %}<a class="btn-gold book" href="{{ site.data.mending_config.book_url }}/book?date={{ d }}&time={{ s.time | url_encode }}&lang={{ L }}" rel="noopener">{{ t_book }}</a>{% else %}<a class="btn-gold book" href="mailto:mendtokyo@gmail.com?subject={{ mail_subj }}%20{{ d }}%20{{ s.time | url_encode }}">{{ t_mail }}</a>{% endif %}</td>
   </tr>
   {% endfor %}
   </tbody>
 </table>
 {% else %}
-<p>{{ t_none }} <a href="mailto:threespacetokyo@gmail.com?subject={{ mail_subj }}">{{ t_none_link }}</a>{{ t_none_tail }}</p>
+<p>{{ t_none }} <a href="mailto:mendtokyo@gmail.com?subject={{ mail_subj }}">{{ t_none_link }}</a>{{ t_none_tail }}</p>
 {% endif %}
 </noscript>
 <div class="cal" id="mt-cal" aria-live="polite"></div>
@@ -66,7 +66,7 @@
     var href;
     if (s.link) href = esc(s.link);
     else if (base) href = base + "/book?date=" + s.date + "&time=" + encodeURIComponent(s.time) + "&lang=" + L;
-    else href = "mailto:threespacetokyo@gmail.com?subject=" + T.mailSubj + "%20" + s.date + "%20" + encodeURIComponent(s.time);
+    else href = "mailto:mendtokyo@gmail.com?subject=" + T.mailSubj + "%20" + s.date + "%20" + encodeURIComponent(s.time);
     var ext = s.link ? ' target="_blank" rel="noopener"' : ' rel="noopener"';
     return '<a class="' + cls + '" href="' + href + '"' + ext + title + ' aria-label="' + esc(s.time) + ", " + (seatsTxt(n) || T.book) + '">' + inner + '</a>';
   }
@@ -119,7 +119,7 @@
     var limit = addMonths(ymOf(today), MONTHS_AHEAD + 1) + "-01";
     list = list.filter(function(s){ return s.date >= today && s.date < limit && s.status !== "cancelled"; })
                .sort(function(a, b){ return (a.date + a.time) < (b.date + b.time) ? -1 : 1; });
-    if (!list.length) { root.innerHTML = "<p>" + T.none + ' <a href="mailto:threespacetokyo@gmail.com?subject=' + T.mailSubj + '">' + T.noneLink + "</a>" + T.noneTail + "</p>"; return; }
+    if (!list.length) { root.innerHTML = "<p>" + T.none + ' <a href="mailto:mendtokyo@gmail.com?subject=' + T.mailSubj + '">' + T.noneLink + "</a>" + T.noneTail + "</p>"; return; }
     state.list = list; state.seats = seats || {};
     draw();
   }

@@ -274,7 +274,7 @@ async function book(url, env) {
              line_items: [{ catalog_object_id: item.variationId, quantity: "1", note: `${prettyDate(date)}, ${time} · Asakusabashi` }] },
     checkout_options: { allow_tipping: false, ask_for_shipping_address: false, enable_coupon: false, enable_loyalty: false,
                         redirect_url: sitePage(env, "en") + "thanks/?lang=" + lang + "&d=" + date + "&t=" + encodeURIComponent(time),
-                        merchant_support_email: "threespacetokyo@gmail.com" },
+                        merchant_support_email: "mendtokyo@gmail.com" },
   });
   return Response.redirect(r.payment_link.url, 302);
 }
