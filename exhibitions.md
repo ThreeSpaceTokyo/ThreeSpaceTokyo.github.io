@@ -9,14 +9,16 @@ toc_sticky: false
 
 ## Ongoing & Upcoming
 
+*No upcoming exhibitions announced yet — follow [@threespacetokyo](https://www.instagram.com/threespacetokyo/) for news.*
+
+## Past
+
 ### OPEN — Rikako Otani (2026)
-<!-- ends: 2026-12-20 -->
 **Reception:** Friday, December 18, 18:00–21:00  
 **Exhibition:** December 19–20, 12:00–18:00
 
 OPEN presents an installation of songs, sculptures, and videos by Rikako Otani, taking inspiration from Three Space Tokyo as a place where varied exhibitions bring different people together. The theme "open" brought to mind the act of opening notebooks and zippers: Otani fills notebooks with handwritten lyrics from songs composed around this theme, repeating the words across their pages. Printed on fabric and joined with zippers, these writings become parts of a larger installation. Bringing together song, fabric, and moving images, the exhibition invites visitors to experience the sense of opening up a space.
 
-## Past
 
 ### WORKS IN PROGRESS – IN SITU: Creative Incubator Open Studio (2026)
 **Open Installation:** Sunday, December 6, 9:00–18:00  
