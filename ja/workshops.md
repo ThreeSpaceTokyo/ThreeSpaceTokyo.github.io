@@ -8,6 +8,17 @@ toc: true
 toc_sticky: true
 ---
 
+## 近日開催
+
+### EXTREMES: Ocean, Depth, Life and Plastic — 3Space2Move × Rafael Kalil (2027)
+<!-- ends: 2027-02-14 -->
+**日程：** 2027年2月12日–14日  
+**会場：** Three Space Tokyo（東京都台東区浅草橋3-6-6）  
+**Instagram：** [@3space2move](https://www.instagram.com/3space2move/)
+
+Three Space to MoveとRafael Kalilによるパフォーマンス・プロジェクト。時間・詳細は追ってお知らせします。
+
+
 ## 開催中
 
 ### MendTokyo — 金継ぎワークショップ

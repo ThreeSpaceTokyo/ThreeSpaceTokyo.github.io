@@ -10,7 +10,22 @@ toc_sticky: false
 
 ## 開催中・今後の展覧会
 
-*今後の展覧会は近日お知らせします。最新情報は[@threespacetokyo](https://www.instagram.com/threespacetokyo/)をご覧ください。*
+### 2027年 プログラム（1月〜6月）
+
+2027年前半の展覧会プログラムです。レセプション、開廊時間、詳細は、各展覧会が近づき次第、このページと[@threespacetokyo](https://www.instagram.com/threespacetokyo/)でお知らせします。
+
+- **1月15日–18日** · [Aydin Hamami](https://www.aydinhamami.com/) — *Kara Çadır* <!-- ends: 2027-01-18 -->
+- **1月22日–25日** · [Sheila Pinkel](https://en.wikipedia.org/wiki/Sheila_Pinkel)（キュレーション：[Tal Yizrael](https://leonardo.info/led/22151)） <!-- ends: 2027-01-25 -->
+- **2月19日–22日** · Andrea Tusimova <!-- ends: 2027-02-22 -->
+- **3月19日–22日** · Alice Suleimanova — *To Desire, To Be Undesired* <!-- ends: 2027-03-22 -->
+- **3月26日–29日** · Owen Law <!-- ends: 2027-03-29 -->
+- **4月14日–17日** · *For The Future* — グループ展：Zhou Yi、Inès Julien、中薗こもも、[佐々木萌花](https://www.instagram.com/moka.sasaki/)、[野中佐和子](https://www.instagram.com/nonaka_hpa/) <!-- ends: 2027-04-17 -->
+- **4月23日–26日** · [小笠原彩](https://www.ayaogas.com/) <!-- ends: 2027-04-26 -->
+- **5月21日–31日** · [Andrzej Wasilewski](https://www.instagram.com/andrzej__wasilewski/) — *The Albedo Effect* <!-- ends: 2027-05-31 -->
+- **6月4日–7日** · [Works in Progress – in situ](/ja/workshops/#works-in-progress--in-situ) — グループ展 <!-- ends: 2027-06-07 -->
+- **6月25日–28日** · [Javier González Pesce](https://www.tokyoartsandspace.jp/en/creator/index/G/1649.html) <!-- ends: 2027-06-28 -->
+
+パフォーマンスやイベント（3Space2Move × Rafael Kalil《EXTREMES: Ocean, Depth, Life and Plastic》2月12日–14日 など）は[ワークショップ・イベント](/ja/workshops/)ページをご覧ください。
 
 ## 過去の展覧会
 

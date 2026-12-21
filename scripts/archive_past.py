@@ -33,8 +33,21 @@ def split_entries(block):
     pre = parts[0]
     return pre, [p for p in parts[1:] if p.strip()]
 
+LIST_MARK = re.compile(r"^- .*<!--\s*ends:\s*(\d{4}-\d{2}-\d{2})\s*-->[ \t]*\n", re.M)
+
+def prune_list_lines(text, today):
+    """Drop program-list bullet lines whose inline end date has passed."""
+    removed = []
+    def sub(m):
+        if datetime.date.fromisoformat(m.group(1)) < today:
+            removed.append(m.group(0).strip()); return ""
+        return m.group(0)
+    return LIST_MARK.sub(sub, text), removed
+
 def process(path, past_title, placeholder, today, dry):
     src = open(path, encoding="utf-8").read()
+    src, pruned = prune_list_lines(src, today)
+    for l in pruned: print(f"{path}: removed from program list: {l[:70]}")
     fm_end = src.index("\n---", 3) + 4
     fm, body = src[:fm_end], src[fm_end:]
     # sections at level 2
@@ -65,7 +78,10 @@ def process(path, past_title, placeholder, today, dry):
     past_i = len([s for s in sections if s.split("\n", 1)[0].strip() != past_title and sections.index(s) < sections.index(next(x for x in sections if x.split("\n",1)[0].strip()==past_title))])
     for h in warn: print(f"{path}: no end-date marker, left in place: {h}")
     if not moved:
-        print(f"{path}: nothing to move"); return False
+        if pruned and not dry:
+            out = fm + head + "".join(sections)
+            open(path, "w", encoding="utf-8").write(out)
+        print(f"{path}: nothing to move"); return bool(pruned)
     moved.sort(key=lambda t: t[0], reverse=True)          # latest end date first
     for end, e in moved: print(f"{path}: -> Past: {e.split(chr(10),1)[0].strip()} (ended {end})")
     ppre, pentries = split_entries(sections[past_i])

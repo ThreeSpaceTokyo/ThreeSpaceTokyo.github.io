@@ -9,7 +9,22 @@ toc_sticky: false
 
 ## Ongoing & Upcoming
 
-*No upcoming exhibitions announced yet — follow [@threespacetokyo](https://www.instagram.com/threespacetokyo/) for news.*
+### 2027 Program (January–June)
+
+Our exhibition program for the first half of 2027. Receptions, opening hours and full details will be announced here and on [@threespacetokyo](https://www.instagram.com/threespacetokyo/) as each show approaches.
+
+- **January 15–18** · [Aydin Hamami](https://www.aydinhamami.com/) — *Kara Çadır* <!-- ends: 2027-01-18 -->
+- **January 22–25** · [Sheila Pinkel](https://en.wikipedia.org/wiki/Sheila_Pinkel), curated by [Tal Yizrael](https://leonardo.info/led/22151) <!-- ends: 2027-01-25 -->
+- **February 19–22** · Andrea Tusimova <!-- ends: 2027-02-22 -->
+- **March 19–22** · Alice Suleimanova — *To Desire, To Be Undesired* <!-- ends: 2027-03-22 -->
+- **March 26–29** · Owen Law <!-- ends: 2027-03-29 -->
+- **April 14–17** · *For The Future* — group exhibition: Zhou Yi, Inès Julien, Komomo Nakazono, [Moka Sasaki](https://www.instagram.com/moka.sasaki/), [Sawako Nonaka](https://www.instagram.com/nonaka_hpa/) <!-- ends: 2027-04-17 -->
+- **April 23–26** · [Aya Ogasawara](https://www.ayaogas.com/) <!-- ends: 2027-04-26 -->
+- **May 21–31** · [Andrzej Wasilewski](https://www.instagram.com/andrzej__wasilewski/) — *The Albedo Effect* <!-- ends: 2027-05-31 -->
+- **June 4–7** · [Works in Progress – in situ](/workshops/#works-in-progress--in-situ) — group exhibition <!-- ends: 2027-06-07 -->
+- **June 25–28** · [Javier González Pesce](https://www.tokyoartsandspace.jp/en/creator/index/G/1649.html) <!-- ends: 2027-06-28 -->
+
+Performances and events, including *EXTREMES: Ocean, Depth, Life and Plastic* (3Space2Move × Rafael Kalil, February 12–14), are listed on the [Workshops & Events](/workshops/) page.
 
 ## Past
 
