@@ -19,8 +19,8 @@ toc_sticky: false
 - **2月19日–22日** · Andrea Tusimova <!-- ends: 2027-02-22 -->
 - **3月19日–22日** · Alice Suleimanova — *To Desire, To Be Undesired* <!-- ends: 2027-03-22 -->
 - **3月26日–29日** · Owen Law <!-- ends: 2027-03-29 -->
-- **4月14日–17日** · *For The Future* — グループ展：Zhou Yi、Inès Julien、中薗こもも、[佐々木萌花](https://www.instagram.com/moka.sasaki/)、[野中佐和子](https://www.instagram.com/nonaka_hpa/) <!-- ends: 2027-04-17 -->
 - **4月23日–26日** · [小笠原彩](https://www.ayaogas.com/) <!-- ends: 2027-04-26 -->
+- **5月14日–17日** · *For The Future* — グループ展：Zhou Yi、Inès Julien、中薗こもも、[佐々木萌花](https://www.instagram.com/moka.sasaki/)、[野中佐和子](https://www.instagram.com/nonaka_hpa/) <!-- ends: 2027-05-17 -->
 - **5月21日–31日** · [Andrzej Wasilewski](https://www.instagram.com/andrzej__wasilewski/) — *The Albedo Effect* <!-- ends: 2027-05-31 -->
 - **6月4日–7日** · [Works in Progress – in situ](/ja/workshops/#works-in-progress--in-situ) — グループ展 <!-- ends: 2027-06-07 -->
 - **6月25日–28日** · [Javier González Pesce](https://www.tokyoartsandspace.jp/en/creator/index/G/1649.html) <!-- ends: 2027-06-28 -->

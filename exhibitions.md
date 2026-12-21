@@ -18,8 +18,8 @@ Our exhibition program for the first half of 2027. Receptions, opening hours and
 - **February 19–22** · Andrea Tusimova <!-- ends: 2027-02-22 -->
 - **March 19–22** · Alice Suleimanova — *To Desire, To Be Undesired* <!-- ends: 2027-03-22 -->
 - **March 26–29** · Owen Law <!-- ends: 2027-03-29 -->
-- **April 14–17** · *For The Future* — group exhibition: Zhou Yi, Inès Julien, Komomo Nakazono, [Moka Sasaki](https://www.instagram.com/moka.sasaki/), [Sawako Nonaka](https://www.instagram.com/nonaka_hpa/) <!-- ends: 2027-04-17 -->
 - **April 23–26** · [Aya Ogasawara](https://www.ayaogas.com/) <!-- ends: 2027-04-26 -->
+- **May 14–17** · *For The Future* — group exhibition: Zhou Yi, Inès Julien, Komomo Nakazono, [Moka Sasaki](https://www.instagram.com/moka.sasaki/), [Sawako Nonaka](https://www.instagram.com/nonaka_hpa/) <!-- ends: 2027-05-17 -->
 - **May 21–31** · [Andrzej Wasilewski](https://www.instagram.com/andrzej__wasilewski/) — *The Albedo Effect* <!-- ends: 2027-05-31 -->
 - **June 4–7** · [Works in Progress – in situ](/workshops/#works-in-progress--in-situ) — group exhibition <!-- ends: 2027-06-07 -->
 - **June 25–28** · [Javier González Pesce](https://www.tokyoartsandspace.jp/en/creator/index/G/1649.html) <!-- ends: 2027-06-28 -->
