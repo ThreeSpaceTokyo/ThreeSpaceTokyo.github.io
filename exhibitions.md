@@ -72,6 +72,14 @@ Three Space Tokyo was the main venue of Ephemere Photo Fest 2026, an internation
 Weekends were for public programs — artist talks, book launches, free workshops (anthotype, cyanotype, mordançage, zine making) and social gatherings; weekdays were for quiet exhibition viewing.
 
 
+### BIRTHDAY STORIES — Negar Kaghazchi (2026)
+**Reception:** Friday, September 25, 18:00–21:00  
+**Exhibition:** September 26–October 1, 14:00–19:00 (Closed Mon & Wed)
+
+Birthday Stories presents a new series of paintings and installations by Negar Kaghazchi, exploring time, memory, and the rituals of everyday life. Taking its title from a collection of short stories edited by Haruki Murakami, the exhibition reflects on birthdays as quiet encounters with time. Through recurring motifs and atmospheric installations, Kaghazchi revisits familiar rituals such as decorating cakes, lighting candles, and taking photographs, uncovering beauty and meaning within impermanence.
+
+**[Exhibition Page](/exhibitions/negar-kaghazchi-birthday-stories/)** (Including Works for Purchase)
+
 ### UPROOTING — Group Exhibition (2026)
 **Reception:** Friday, September 18, 18:00–21:00  
 **Exhibition:** September 19–21, 12:00–18:00  
@@ -80,14 +88,6 @@ Weekends were for public programs — artist talks, book launches, free workshop
 
 Uprooting brings together four artists whose practices reflect experiences of moving between places and cultures. The exhibition explores how leaving a familiar place transforms our sense of home, memory, language, and belonging. "Uprooting" describes both displacement and the process of adapting, transforming, and growing somewhere new.
 
-
-### BIRTHDAY STORIES — Negar Kaghazchi (2026)
-**Reception:** Friday, September 25, 18:00–21:00  
-**Exhibition:** September 26–October 1, 14:00–19:00 (Closed Mon & Wed)
-
-Birthday Stories presents a new series of paintings and installations by Negar Kaghazchi, exploring time, memory, and the rituals of everyday life. Taking its title from a collection of short stories edited by Haruki Murakami, the exhibition reflects on birthdays as quiet encounters with time. Through recurring motifs and atmospheric installations, Kaghazchi revisits familiar rituals such as decorating cakes, lighting candles, and taking photographs, uncovering beauty and meaning within impermanence.
-
-**[Exhibition Page](/exhibitions/negar-kaghazchi-birthday-stories/)** (Including Works for Purchase)
 
 ### SPECTRAL LANDSCAPES — Suzanne Mooney (2026)
 **Reception:** Friday, September 11, 18:00–21:00  
