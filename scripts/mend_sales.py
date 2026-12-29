@@ -44,7 +44,7 @@ if __name__=="__main__":
     with urllib.request.urlopen(request,timeout=20) as r:
         token=json.load(r)["value"]
     upload=urllib.request.Request(ENDPOINT,data=json.dumps(rows).encode(),
-        headers={"Authorization":"Bearer "+token,"Content-Type":"application/json"})
+        headers={"User-Agent":"ThreeSpaceTokyo-Reporting/1.0","Authorization":"Bearer "+token,"Content-Type":"application/json"})
     with urllib.request.urlopen(upload,timeout=45) as r:
         if r.status!=204:
             raise SystemExit("Unexpected analytics response")
