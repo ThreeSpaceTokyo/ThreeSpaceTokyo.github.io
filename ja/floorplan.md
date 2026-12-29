@@ -10,19 +10,23 @@ toc_sticky: true
 
 Three Space Tokyoは、1963年に建てられた小さな3階建ての倉庫を使用しており、延床面積は約65 m²です。各階は一本の階段でつながれ、それぞれが独立した部屋になっています。ガラス戸で通りに面した1階のギャラリー、棚に囲まれた2階、静かな最上階。1フロアのみ、または3フロアすべてをお使いいただけます。
 
-<a href="/assets/floorplan/floorplan-sketch.png?full" target="_blank" rel="noopener"><img src="/assets/floorplan/floorplan-sketch.png" alt="Three Space Tokyo フロアプラン（1階〜3階）" style="max-width:100%;"></a>
+<a href="/assets/floorplan/floorplan-sketch.png?full&amp;v=4" target="_blank" rel="noopener"><img src="/assets/floorplan/floorplan-sketch.png?v=4" alt="Three Space Tokyo フロアプラン（1階〜3階）" style="max-width:100%;"></a>
 
-*縮尺は正確ではありません。参考用です。床面積は建物登記に基づきます。[フロアプラン（PDF）をダウンロード](/assets/floorplan/three-space-tokyo-floor-plan.pdf)*
-
-| 階 | 床面積 | 天井高 |
+| 階 | 床面積 | 平均天井高 |
 |---|---|---|
-| 1F | 23.6 m² | 211.5 cm |
-| 2F | 24.04 m² | 計測予定 |
-| 3F | 17.55 m² | 計測予定 |
+| 1F | 23.6 m² | 211.3 cm |
+| 2F | 24.04 m² | 204.7 cm |
+| 3F | 17.55 m² | 213.7 cm |
+
+*天井高は各階の複数箇所で測った値の平均です。場所によって多少異なります。*
 
 ## 1階
 
-メインギャラリーは幅3.5 mのガラス引き戸で通りに直接面しており、室内全体が外から見えます。奥行きは約7.4 m。白い壁、コンクリートの床、ライティングレールを備え、壁沿いに黒い階段が上階へと続きます。奥の部屋にトイレと流しがあります。
+メインギャラリーは幅3.5 mのガラス引き戸で通りに直接面しており、室内全体が外から見えます。白い壁、コンクリートの床、ライティングレールを備え、壁沿いに黒い階段が上階へと続きます。奥の部屋にトイレと流しがあります。
+
+<a href="/assets/floorplan/1f-wall.png?full" target="_blank" rel="noopener"><img src="/assets/floorplan/1f-wall.png" alt="1階｜入口から見て右側の壁（単位：cm）" loading="lazy" style="display:block;width:84%;margin:0 auto;"></a>
+
+*1階｜入口から見て右側の壁（単位：cm）*
 
 <a href="/assets/floorplan/1f.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/1f.jpg" alt="通りから見た1階" style="max-width:100%;"></a>
 
@@ -31,6 +35,10 @@ Three Space Tokyoは、1963年に建てられた小さな3階建ての倉庫を�
 ## 2階
 
 コンクリート打ち放しの壁と緑色に塗られた床を持つ、工房のような空間です。奥の窓から光が入ります。三方の壁に沿って木製の収納棚があり、展示に使うことも、必要に応じて片付けることもできます。階段は手すりの奥、部屋の一端に上がってきます。さらに階段が3階へと続きます。
+
+<a href="/assets/floorplan/2f-shelves.png?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-shelves.png" alt="2階｜収納棚（単位：cm）" loading="lazy" style="display:block;width:100%;margin:0 auto;"></a>
+
+*2階｜収納棚（単位：cm）*
 
 <a href="/assets/floorplan/2f-a.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-a.jpg" alt="2階の棚と窓" style="max-width:100%;"></a>
 
