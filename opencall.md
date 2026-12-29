@@ -36,7 +36,7 @@ All other dates at Three Space Tokyo.
 
 ### Performances
 
-[February 12–14, 2027 at Three Space Tokyo, Asakusabashi](/workshops/#extremes). Performance times will be announced on the Workshops page.
+[February 12–14, 2027 at Three Space Tokyo, Asakusabashi](/workshops/#extremes). Performance times will be announced on the Programs page.
 
 Performers must commit to at least five full rehearsal days and one performance. Artists’ schedules are flexible. This is an unpaid collaborative project. Participation is free. 3Space2Move covers movement training and venue rental.
 

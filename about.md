@@ -3,47 +3,39 @@ layout: single
 title: "About"
 author_profile: false
 permalink: /about/
-toc: true
-toc_sticky: true
+classes: gallery-about
+toc: false
 ---
 
-## Overview
+Three Space Tokyo is an independent, artist-run conceptual gallery and experimental space in Asakusabashi, Tokyo.
 
-Three Space Tokyo is an artist-run conceptual gallery and experimental space in Asakusabashi, Tokyo, founded in the summer of 2025. We occupy a three-storey former warehouse built in 1963. We host exhibitions by international and Japan-based artists, usually short and often experimental, alongside performances and workshops. The gallery is independent and self-funded, and we welcome proposals, collaborations, and support.
+In the summer of 2025, we took over a small three-storey warehouse built in 1963. Since then, each exhibition, performance and gathering has reshaped the space.
 
-## Find Us
+We work across disciplines and cultures, bringing international artists together with the Tokyo community.
 
-<iframe class="about-map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3-6-6+Asakusabashi,+Taito-ku,+Tokyo+111-0053&output=embed" title="Three Space Tokyo"></iframe>
+<img class="about-street" src="/assets/asakusabashi-evening.jpg" width="1600" height="1266" alt="Light from Three Space Tokyo’s glass entrance spills onto a quiet street in Asakusabashi at dusk.">
 
-**Three Space Tokyo**  
-3-6-6 Asakusabashi, Taito-ku, Tokyo 111-0053
+[Explore the space and floor plan →](/floorplan/)
 
-About 6 minutes on foot from **Asakusabashi Station** (JR Sobu Line / Toei Asakusa Line, exit A4). From Akihabara it is one stop on the Sobu Line.
+## Visit
+{: #find-us}
 
-[Open in Google Maps](https://maps.app.goo.gl/4ShWV12RVVhVmNTi6){: target="_blank" rel="noopener"}
+3-6-6 Asakusabashi, Taito-ku, Tokyo 111-0053<br>
+6 minutes on foot from Asakusabashi Station<br>
+JR Sobu Line / Toei Asakusa Line, Exit A4
 
-Email: [threespacetokyo@gmail.com](mailto:threespacetokyo@gmail.com)  
-Instagram: [@threespacetokyo](https://www.instagram.com/threespacetokyo/)
+[Google Maps ↗](https://maps.app.goo.gl/4ShWV12RVVhVmNTi6){: target="_blank" rel="noopener"}
 
-## Opening Hours
+Opening hours vary by exhibition. Please check [what’s on](/exhibitions/) before visiting.
 
-Opening hours vary by exhibition. Please check the [Exhibitions](/exhibitions/) page or our [Instagram](https://www.instagram.com/threespacetokyo/) before visiting.
+[Instagram](https://www.instagram.com/threespacetokyo/) · [threespacetokyo@gmail.com](mailto:threespacetokyo@gmail.com)
 
-## The Space
+## Get Involved
 
-Three floors of a small former warehouse, each with its own character: a street-level gallery with a glass front, a raw concrete second floor lined with shelving, and a quieter room at the top. Dimensions, ceiling heights and photos are on the [Floor Plan](/floorplan/) page.
+<div><a class="about-call" id="open-call" href="/opencall/">Open Call <span aria-hidden="true">→</span></a></div>
 
-## News & Events
-
-For the latest news and upcoming events, follow us on Instagram: [@threespacetokyo](https://www.instagram.com/threespacetokyo/)
-
-## Open Call
-
-**[EXTREMES — Performers & artists](/opencall/)** · Apply by January 5, 2027. Join 3Space2Move and Rafael Kalil for an experimental performance at Three Space Tokyo on February 12–14. Beginners are welcome.
-
-**Exhibitions** · Our next call for solo and group exhibitions opens in February 2027. The deadline is April 15, 2027. We’ll post the application details on the [Open Call page](/opencall/).
-
-## Experimental Collaboration
+<details markdown="1" id="experimental-collaboration">
+<summary>Experimental Collaboration</summary>
 
 What would you like to try at Three Space Tokyo? It might be a performance, a conversation, a one-night experiment or something we haven’t imagined yet.
 
@@ -59,10 +51,19 @@ Ideas can still be taking shape. As a small team, we can only reply to proposals
 
 For solo and group exhibitions, please apply through our regular open call. We don’t review unsolicited portfolios or exhibition proposals by email.
 
-## House Rules
+</details>
+
+<details markdown="1" id="house-rules">
+<summary>House Rules</summary>
 
 Three Space Tokyo is a space to create and connect across disciplines and cultures. All who enter the space are expected to treat others with respect and curiosity, to communicate with care, and to respect consent and personal boundaries. Harassment, discrimination, or exclusionary behavior of any kind is not tolerated. Please care for the space and shared materials, and be mindful of noise, safety, and the comfort of those around you. If someone's behavior violates these principles, the organizers may ask them to leave and may restrict future participation to protect the safety and integrity of the space.
 
+</details>
+
 ## Support Us
 
-Three Space Tokyo runs on the time, skills, and resources of a small team, and on the goodwill of the artists and visitors who spend time here. We have been prioritizing experimentation and connection over profit, and we would like to keep it this way. If you would like to support us, you can [make a contribution here](https://square.link/u/QOUHciYw). Any amount is appreciated, and so is simply coming back and sharing interesting ideas with us and with others.
+Three Space Tokyo runs on the time, skills, and resources of a small team, and on the goodwill of the artists and visitors who spend time here. We have been prioritizing experimentation and connection over profit, and we would like to keep it this way.
+
+If you would like to support us, you can [make a contribution here](https://square.link/u/QOUHciYw). Any amount is appreciated, and so is simply coming back and sharing interesting ideas with us and with others.
+
+If you would like to support one of our [existing programs](/workshops/), or help us bring a new experimental program to life, we'd love to [hear from you](mailto:threespacetokyo@gmail.com?subject=Program%20Support).

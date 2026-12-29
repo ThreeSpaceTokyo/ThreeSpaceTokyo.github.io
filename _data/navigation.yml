@@ -4,11 +4,13 @@ main:
     url: /about/
   - title: "Exhibitions"
     url: /exhibitions/
-  - title: "Workshops"
+  - title: "Programs"
     url: /workshops/
+  - title: "Open Call"
+    url: /opencall/
   - title: "MendTokyo"
     url: /mendtokyo/
-  - title: "Works for Purchase"
+  - title: "Available Works"
     url: /works/
 
 # Japanese menu (pages under /ja/)
@@ -17,8 +19,10 @@ ja:
     url: /ja/about/
   - title: "展覧会"
     url: /ja/exhibitions/
-  - title: "ワークショップ"
+  - title: "プログラム"
     url: /ja/workshops/
+  - title: "公募"
+    url: /ja/opencall/
   - title: "MendTokyo"
     url: /mendtokyo/ja/
   - title: "作品販売"

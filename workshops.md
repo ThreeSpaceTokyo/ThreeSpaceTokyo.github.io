@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Workshops"
+title: "Programs"
 author_profile: false
 permalink: /workshops/
 toc: true

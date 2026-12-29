@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Works for Purchase"
+title: "Available Works"
 author_profile: false
 permalink: /works/
 toc: false

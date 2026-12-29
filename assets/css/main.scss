@@ -18,6 +18,19 @@ search: false
 .greedy-nav a.lang-switch__btn { color: #8a8a8a; background: transparent; border: 1px solid #bbb; }
 .greedy-nav a.lang-switch__btn:hover { color: #555; border-color: #888; background: #f3f3f3; text-decoration: none; }
 
-/* About page: small map floated right of the address */
-.about-map { float: right; width: 45%; max-width: 360px; aspect-ratio: 4/3; border: 0; border-radius: 3px; margin: 0 0 1em 1.5em; }
-@media (max-width: 600px) { .about-map { float: none; width: 100%; max-width: none; margin: 0.5em 0 1em; } }
+.gallery-about {
+  .page { float: none; width: 100%; max-width: 36em; padding: 0; margin: 0 auto; }
+  .page__content { line-height: 1.65; overflow-wrap: anywhere; }
+  .page__content h2 { margin: 2.25em 0 .7em; border: 0; padding: 0; }
+  .about-street { display: block; width: 100%; height: auto; margin: 1.8em 0 .6em; }
+  .about-call, summary {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: .75em; color: inherit; font-weight: 600; cursor: pointer;
+    min-height: 2.75em; text-decoration: none; list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-weight: 400; font-size: 1.2em; }
+  details[open] summary::after { content: "−"; }
+  details[open] { padding-bottom: .6em; }
+  details, .about-call { scroll-margin-top: 1.5em; }
+}

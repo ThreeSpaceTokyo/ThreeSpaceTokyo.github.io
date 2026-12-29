@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "ワークショップ"
+title: "プログラム"
 author_profile: false
 permalink: /ja/workshops/
 lang: ja
