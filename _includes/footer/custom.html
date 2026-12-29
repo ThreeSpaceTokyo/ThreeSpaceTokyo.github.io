@@ -1,3 +1,15 @@
 <!-- start custom footer snippets -->
 
 <!-- end custom footer snippets -->
+<details style="font-size:0.8em;max-width:52em;margin:1em 0">
+{% if page.url contains '/ja/' %}
+<summary>アクセス解析について</summary>
+流入元の分類、閲覧ページ、言語、予約などのクリックを日ごとに集計しています。流入元とサイト内の経路はこのタブに一時保存します。解析用のCookieや個人識別子は使用しません。Cloudflareが通信を処理し、集計データは90日間保存します。Global Privacy ControlまたはDo Not Trackを有効にするとアクセス解析を停止できます。
+{% elsif page.url contains '/fr/' %}
+<summary>Mesure d’audience</summary>
+Nous comptons les visites et les clics, y compris vers la réservation, par source, parcours, page et langue. Cet onglet garde temporairement la source et le parcours, sans cookie de mesure ni identifiant individuel. Cloudflare traite les requêtes et conserve les totaux pendant 90 jours. Activez Global Privacy Control ou Do Not Track pour désactiver cette mesure.
+{% else %}
+<summary>Site analytics</summary>
+We count visits and clicks, including booking clicks, by source category, site route, page and language. This tab temporarily remembers the source and route. We use no analytics cookies or visitor IDs. Cloudflare processes requests and stores daily totals for 90 days. Enable Global Privacy Control or Do Not Track to opt out of these counters.
+{% endif %}
+</details>
