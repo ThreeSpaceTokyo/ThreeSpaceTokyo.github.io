@@ -24,23 +24,23 @@ Three Space Tokyoは、1963年に建てられた小さな3階建ての倉庫を�
 
 メインギャラリーは幅3.5 mのガラス引き戸で通りに直接面しており、室内全体が外から見えます。白い壁、コンクリートの床、ライティングレールを備え、壁沿いに黒い階段が上階へと続きます。奥の部屋にトイレと流しがあります。
 
-<a href="/assets/floorplan/1f-wall.png?full" target="_blank" rel="noopener"><img src="/assets/floorplan/1f-wall.png" alt="1階｜入口から見て右側の壁（単位：cm）" loading="lazy" style="display:block;width:84%;margin:0 auto;"></a>
-
-*1階｜入口から見て右側の壁（単位：cm）*
-
 <a href="/assets/floorplan/1f.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/1f.jpg" alt="通りから見た1階" style="max-width:100%;"></a>
 
 *撮影：[@takumy_kikuty](https://www.instagram.com/takumy_kikuty/)、Lina Teufel「THREE PIECES OF STEEL」展にて*
 
+<a href="/assets/floorplan/1f-wall.png?full" target="_blank" rel="noopener"><img src="/assets/floorplan/1f-wall.png" alt="1階｜入口から見て右側の壁（単位：cm）" loading="lazy" style="display:block;width:84%;margin:0 auto;"></a>
+
+*1階｜入口から見て右側の壁（単位：cm）*
+
 ## 2階
 
-コンクリート打ち放しの壁と緑色に塗られた床を持つ、工房のような空間です。奥の窓から光が入ります。三方の壁に沿って木製の収納棚があり、展示に使うことも、必要に応じて片付けることもできます。階段は手すりの奥、部屋の一端に上がってきます。さらに階段が3階へと続きます。
+コンクリート打ち放しの壁と緑色に塗られた床を持つ、工房のような空間です。奥の窓から光が入ります。三方の壁に沿って木製の収納棚があり、展示に使うことも、必要に応じて片付けることもできます。階段は手すりの奥、部屋の一端に上がってきます。写真では手すりはピンク色ですが、現在は黒く塗り替えられています。さらに階段が3階へと続きます。
+
+<a href="/assets/floorplan/2f-a.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-a.jpg" alt="2階の棚と窓" style="max-width:100%;"></a>
 
 <a href="/assets/floorplan/2f-shelves.png?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-shelves.png" alt="2階｜収納棚（単位：cm）" loading="lazy" style="display:block;width:100%;margin:0 auto;"></a>
 
 *2階｜収納棚（単位：cm）*
-
-<a href="/assets/floorplan/2f-a.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-a.jpg" alt="2階の棚と窓" style="max-width:100%;"></a>
 
 <a href="/assets/floorplan/2f-b.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-b.jpg" alt="階段側から見た2階" style="max-width:60%;"></a>
 
