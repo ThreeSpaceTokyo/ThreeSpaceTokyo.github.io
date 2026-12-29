@@ -1,11 +1,6 @@
 name: Private MendTokyo sales totals
 on:
-  schedule:
-    - cron: '37 1,7,15,21 * * *'
   workflow_dispatch:
-  push:
-    branches: [master]
-    paths: ['scripts/mend_sales.py', '.github/workflows/mend-sales.yml']
 permissions:
   contents: read
   id-token: write
