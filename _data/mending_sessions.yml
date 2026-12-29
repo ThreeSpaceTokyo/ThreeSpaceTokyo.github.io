@@ -46,3 +46,7 @@
 - { date: 2027-03-05, time: "14:00–16:00", location: asakusabashi, link: "https://square.link/u/ubaInXPi", channel: direct, status: open, seats: 4 }
 - { date: 2027-03-10, time: "10:00–12:00", location: asakusabashi, link: "https://square.link/u/jLGZyuyD", channel: direct, status: open, seats: 4 }
 - { date: 2027-03-10, time: "14:00–16:00", location: asakusabashi, link: "https://square.link/u/V1kjhj9j", channel: direct, status: open, seats: 4 }
+- { date: 2027-03-11, time: "10:00–12:00", location: asakusabashi, link: "https://square.link/u/PVo6tcve", channel: direct, status: open, seats: 4 }
+- { date: 2027-03-11, time: "14:00–16:00", location: asakusabashi, link: "https://square.link/u/AYj7UzTv", channel: direct, status: open, seats: 4 }
+- { date: 2027-03-12, time: "10:00–12:00", location: asakusabashi, link: "https://square.link/u/UjKM5OLQ", channel: direct, status: open, seats: 4 }
+- { date: 2027-03-12, time: "14:00–16:00", location: asakusabashi, link: "https://square.link/u/cSQ6QI70", channel: direct, status: open, seats: 4 }
