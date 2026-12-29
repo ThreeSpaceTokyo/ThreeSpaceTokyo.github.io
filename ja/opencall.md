@@ -35,7 +35,7 @@ title: "公募"
 
 ### 本番
 
-2月12〜14日、Three Space Tokyoにて
+[2027年2月12〜14日、Three Space Tokyo（浅草橋）](/ja/workshops/#extremes)で開催します。開演時間は決まり次第お知らせします。
 
 出演者は練習に終日5日以上、本番に1公演以上参加できる方。アーティストの参加日程は個別にご相談ください。無報酬での共同制作です。参加費は無料で、トレーニング費と会場費は3Space2Moveが負担します。
 
@@ -43,7 +43,9 @@ title: "公募"
 
 振付：[@negaonegina](https://www.instagram.com/negaonegina/)　音楽：[@rafakalil](https://www.instagram.com/rafakalil/)　ポスター写真：[@finger223](https://www.instagram.com/finger223/)
 
----
+## 次回の展覧会公募
+
+個展・グループ展の公募は2027年2月に開始し、4月15日に締め切る予定です。応募方法はこちらでお知らせします。展覧会の企画はメールでは受け付けていません。
 
 <details markdown="1">
 <summary>過去の展覧会公募｜2027年1月〜6月（募集終了）</summary>

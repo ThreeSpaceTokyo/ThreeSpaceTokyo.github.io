@@ -39,9 +39,25 @@ For the latest news and upcoming events, follow us on Instagram: [@threespacetok
 
 ## Open Call
 
-Our next open call for exhibitions opens in February 2027, with a deadline of April 15, 2027. The [Open Call](/opencall/) page will be updated with details and how to apply when the call opens; until then it shows the previous call.
+**[EXTREMES — Performers & artists](/opencall/)** · Apply by January 5, 2027. Join 3Space2Move and Rafael Kalil for an experimental performance at Three Space Tokyo on February 12–14. Beginners are welcome.
 
-Outside the open call, we also welcome ideas for short-term experimental projects and events: a performance, a talk, a one-night show, a workshop. Email us at [threespacetokyo@gmail.com](mailto:threespacetokyo@gmail.com) with a short description of what you have in mind and when you would like to do it, and we'll get back to you.
+**Exhibitions** · Our next call for solo and group exhibitions opens in February 2027. The deadline is April 15, 2027. We’ll post the application details on the [Open Call page](/opencall/).
+
+## Experimental Collaboration
+
+What would you like to try at Three Space Tokyo? It might be a performance, a conversation, a one-night experiment or something we haven’t imagined yet.
+
+We’re drawn to projects that bring people across disciplines and cultures together. Perhaps a work starts with the view through our glass front from the street, or a conversation between an artist and someone who works in Asakusabashi.
+
+Take a look at [the space](/floorplan/), [past exhibitions](/exhibitions/#past) and [workshops and events](/workshops/). If something sparks an idea, [email us](mailto:threespacetokyo@gmail.com?subject=Experimental%20Collaboration) a few paragraphs in your own words.
+
+- What would you like to try?
+- What drew you to Three Space Tokyo? How would this particular space or community shape the project?
+- Who would be involved, and when would you like to do it?
+
+Ideas can still be taking shape. As a small team, we can only reply to proposals we’d like to explore further.
+
+For solo and group exhibitions, please apply through our regular open call. We don’t review unsolicited portfolios or exhibition proposals by email.
 
 ## House Rules
 

@@ -11,12 +11,19 @@ toc_sticky: true
 
 ### EXTREMES: Ocean, Depth, Life and Plastic — 3Space2Move × Rafael Kalil (2027)
 <!-- ends: 2027-02-14 -->
-**Dates:** February 12–14, 2027  
-**Location:** Three Space Tokyo, Asakusabashi 3-6-6, Taito-ku, Tokyo  
-**Instagram:** [@3space2move](https://www.instagram.com/3space2move/)
+<span id="extremes"></span>
 
-A performance project by Three Space to Move with Rafael Kalil. Times and details to be announced.
+**February 12–14, 2027 · Three Space Tokyo, 3-6-6 Asakusabashi, Taito-ku, Tokyo**
 
+Performance times will be announced here.
+
+What might life beneath the ocean’s surface look and sound like inside a three-storey gallery? For one weekend, performers and artists will transform the rooms with movement, contemporary choreography, experimental sound and installations.
+
+Choreography by [@negaonegina](https://www.instagram.com/negaonegina/) · Music by [@rafakalil](https://www.instagram.com/rafakalil/) · [@3space2move](https://www.instagram.com/3space2move/)
+
+**Taking part** · Beginners are welcome. Performers commit to at least five full rehearsal days and one performance. Artists can arrange a flexible schedule. Participation is free and unpaid.
+
+[Rehearsal dates, venues and application details](/opencall/) · Application deadline January 5, 2027.
 
 ## Ongoing
 

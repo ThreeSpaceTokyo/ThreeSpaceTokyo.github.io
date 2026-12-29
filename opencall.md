@@ -36,7 +36,7 @@ All other dates at Three Space Tokyo.
 
 ### Performances
 
-Feb 12–14 at Three Space Tokyo
+[February 12–14, 2027 at Three Space Tokyo, Asakusabashi](/workshops/#extremes). Performance times will be announced on the Workshops page.
 
 Performers must commit to at least five full rehearsal days and one performance. Artists’ schedules are flexible. This is an unpaid collaborative project. Participation is free. 3Space2Move covers movement training and venue rental.
 
@@ -44,7 +44,9 @@ Performers must commit to at least five full rehearsal days and one performance.
 
 Choreography by [@negaonegina](https://www.instagram.com/negaonegina/) · Music by [@rafakalil](https://www.instagram.com/rafakalil/) · Poster photo by [@finger223](https://www.instagram.com/finger223/)
 
----
+## Next exhibition open call
+
+Our next call for solo and group exhibitions opens in February 2027. The deadline is April 15, 2027. We’ll post application details here. We don’t accept exhibition proposals by email.
 
 <details markdown="1">
 <summary>Previous exhibition call · January–June 2027 (closed)</summary>
