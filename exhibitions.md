@@ -10,21 +10,25 @@ toc_sticky: false
 ## Ongoing & Upcoming
 
 ### 2027 Program (January–June)
+<!-- ends: 2027-06-28 -->
 
-Our exhibition program for the first half of 2027. Receptions, opening hours and full details will be announced here and on [@threespacetokyo](https://www.instagram.com/threespacetokyo/) as each show approaches.
+<a href="/assets/program2027.png?full" target="_blank" rel="noopener"><img src="/assets/program2027.png" alt="2027 Program (January–June)" style="width:100%;max-width:720px;"></a>
 
-- **January 15–18** · [Aydin Hamami](https://www.aydinhamami.com/) — *Kara Çadır* <!-- ends: 2027-01-18 -->
-- **January 22–25** · [Sheila Pinkel](https://en.wikipedia.org/wiki/Sheila_Pinkel), curated by [Tal Yizrael](https://leonardo.info/led/22151) <!-- ends: 2027-01-25 -->
-- **February 19–22** · Andrea Tusimova <!-- ends: 2027-02-22 -->
-- **March 19–22** · Alice Suleimanova — *To Desire, To Be Undesired* <!-- ends: 2027-03-22 -->
-- **March 26–29** · Owen Law <!-- ends: 2027-03-29 -->
-- **April 23–26** · [Aya Ogasawara](https://www.ayaogas.com/) <!-- ends: 2027-04-26 -->
-- **May 14–17** · *For The Future* — group exhibition: Zhou Yi, Inès Julien, Komomo Nakazono, [Moka Sasaki](https://www.instagram.com/moka.sasaki/), [Sawako Nonaka](https://www.instagram.com/nonaka_hpa/) <!-- ends: 2027-05-17 -->
-- **May 21–31** · [Andrzej Wasilewski](https://www.instagram.com/andrzej__wasilewski/) — *The Albedo Effect* <!-- ends: 2027-05-31 -->
-- **June 4–7** · [Works in Progress – in situ](/workshops/#works-in-progress--in-situ) — group exhibition <!-- ends: 2027-06-07 -->
-- **June 25–28** · [Javier González Pesce](https://www.tokyoartsandspace.jp/en/creator/index/G/1649.html) <!-- ends: 2027-06-28 -->
+<ul class="visually-hidden">
+<li>January 15–18 · Aydin Hamami — Kara Çadır</li>
+<li>January 22–25 · Sheila Pinkel, curated by Tal Yizrael</li>
+<li>February 12–14 · EXTREMES — 3Space2Move × Rafael Kalil</li>
+<li>February 19–22 · Andrea Tusimova</li>
+<li>March 19–22 · Alice Suleimanova — To Desire, To Be Undesired</li>
+<li>March 26–29 · Owen Law</li>
+<li>April 23–26 · Aya Ogasawara</li>
+<li>May 14–17 · For The Future — group exhibition: Zhou Yi, Inès Julien, Komomo Nakazono, Moka Sasaki, Sawako Nonaka</li>
+<li>May 21–31 · Andrzej Wasilewski — The Albedo Effect</li>
+<li>June 4–7 · Works in Progress – in situ — group exhibition</li>
+<li>June 25–28 · Javier González Pesce</li>
+</ul>
 
-Performances and events, including *EXTREMES: Ocean, Depth, Life and Plastic* (3Space2Move × Rafael Kalil, February 12–14), are listed on the [Workshops & Events](/workshops/) page.
+[EXTREMES — Open call for performers & artists](/opencall/)
 
 ## Past
 

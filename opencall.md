@@ -1,11 +1,56 @@
 ---
 layout: single
 author_profile: false
+title: "Open Call"
 permalink: /opencall/
 ---
 
+## EXTREMES — Open call for performers & artists
+
+<a href="https://forms.gle/WSENxCDU2VRuvppv5"><img src="/assets/extremes_opencall.png" alt="EXTREMES — Open call for performers &amp; artists" style="width:100%;max-width:600px;"></a>
+
+[**Apply for EXTREMES by January 5, 2027**](https://forms.gle/WSENxCDU2VRuvppv5)
+
+An experimental performance by [@3space2move](https://www.instagram.com/3space2move/) × [@rafakalil](https://www.instagram.com/rafakalil/)
+
+We’re looking for people to bring the world beneath the ocean’s surface into Three Space Tokyo with us. For one weekend (February 12–14), our gallery will bring together movement tasks and contemporary choreography, experimental sounds, and installations. What shape it will take is still wide open. Let’s figure it out together.
+
+### Performers
+
+All levels welcome, including complete beginners. You should be comfortable experimenting with others and performing in unconventional spaces.
+
+### Artists
+
+Would you like to help shape the space through light, objects, costumes, projections, or something we haven’t thought of? You’re welcome to perform too!
+
+### Training & rehearsals
+
+10 AM–4 PM each day
+
+- Jan 9, 10, 23, 24, 30, 31
+- Feb 6, 7, 12
+
+Jan 23 & 24 at YODA Studio, Tsukuba, Ibaraki. [@yodatsukuba](https://www.instagram.com/yodatsukuba/)
+
+All other dates at Three Space Tokyo.
+
+### Performances
+
+Feb 12–14 at Three Space Tokyo
+
+Performers must commit to at least five full rehearsal days and one performance. Artists’ schedules are flexible. This is an unpaid collaborative project. Participation is free. 3Space2Move covers movement training and venue rental.
+
+[**Apply for EXTREMES by January 5, 2027**](https://forms.gle/WSENxCDU2VRuvppv5)
+
+Choreography by [@negaonegina](https://www.instagram.com/negaonegina/) · Music by [@rafakalil](https://www.instagram.com/rafakalil/) · Poster photo by [@finger223](https://www.instagram.com/finger223/)
+
+---
+
+<details markdown="1">
+<summary>Previous exhibition call · January–June 2027 (closed)</summary>
+
 <p align="left">
-<img src="/assets/opencall2027.png" width="600"/>
+<img src="/assets/opencall2027.png" width="600" alt="Previous exhibition call · January–June 2027 (closed)"/>
 </p>
 
 ### OPEN CALL 2027 (JANUARY–JUNE)
@@ -16,6 +61,6 @@ We are especially interested in works that respond to our unique space, are proc
 
 Applicants may also choose to be considered separately for Works in Progress – in situ, a five-month creative incubator running from February to June.
 
-**Applications closed on October 15, 2026.** Thank you to everyone who applied — we are reviewing proposals and will be in touch with applicants. The next open call will be announced here and on Instagram.
+Applications closed on October 15, 2026.
 
-More details and application form: [link](https://forms.gle/kZKWFhQUJ6ikjcf18) or link in bio [@threespacetokyo](https://www.instagram.com/threespacetokyo/).
+</details>
