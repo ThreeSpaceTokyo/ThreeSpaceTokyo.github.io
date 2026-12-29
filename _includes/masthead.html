@@ -1,48 +1,27 @@
-{% capture logo_path %}{{ site.logo }}{% endcapture %}
 {% include lang-alt.html %}
-{% if page.lang == "ja" %}{% assign nav_links = site.data.navigation.ja %}{% else %}{% assign nav_links = site.data.navigation.main %}{% endif %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        {% unless logo_path == empty %}
-          <a class="site-logo" href="{{ home_url | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
-        {% endunless %}
-        <div class="site-title site-title--block">
-          <a class="site-title__link" href="{{ home_url | relative_url }}">
-            {{ site.masthead_title | default: site.title }}
-            {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle }}</span>{% endif %}
-          </a>
-          {% if page.lang == "ja" %}
-          <span class="lang-switch"><a class="lang-switch__btn" href="{{ alt_url | relative_url }}" lang="en" hreflang="en">EN</a><span class="lang-switch__btn lang-switch__btn--current" lang="ja">日本語</span></span>
-          {% else %}
-          <span class="lang-switch"><span class="lang-switch__btn lang-switch__btn--current" lang="en">EN</span><a class="lang-switch__btn" href="{{ alt_url | relative_url }}" lang="ja" hreflang="ja">日本語</a></span>
-          {% endif %}
-        </div>
-        <ul class="visible-links">
-          {%- for link in nav_links -%}
-            <li class="masthead__menu-item">
-              <a
-                href="{{ link.url | relative_url }}"
-                {% if link.description %} title="{{ link.description }}"{% endif %}
-                {% if link.target %} target="{{ link.target }}"{% endif %}
-              >{{ link.title }}</a>
-            </li>
-          {%- endfor -%}
-        </ul>
-        {% if site.search == true %}
-        <button class="search__toggle" type="button">
-          <span class="visually-hidden">{{ site.data.ui-text[site.locale].search_label | default: "Toggle search" }}</span>
-          <i class="fas fa-search"></i>
-        </button>
-        {% endif %}
-        <button class="greedy-nav__toggle hidden" type="button">
-          <span class="visually-hidden">{{ site.data.ui-text[site.locale].menu_label | default: "Toggle menu" }}</span>
-          <div class="navicon"></div>
-        </button>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+{% assign nav = site.data.navigation.main %}
+{% if page.lang == "ja" %}
+  {% assign nav = site.data.navigation.ja %}
+  {% assign en = alt_url %}
+  {% assign jp = page.url %}
+{% else %}
+  {% assign en = page.url %}
+  {% assign jp = alt_url %}
+{% endif %}
+{% if page.url contains "/mendtokyo/" %}
+  {% assign en = "/mendtokyo/" %}
+  {% assign jp = "/mendtokyo/ja/" %}
+{% endif %}
+<header class="top">
+  <a href="{{ home_url }}"><img src="/assets/gallery-logo.svg" alt="Three Space Tokyo" width="60"></a>
+  <div class="languages">
+    {% if page.url == en %}<span>EN</span>{% else %}<a href="{{ en }}" lang="en">EN</a>{% endif %} /
+    {% if page.url == jp %}<span>日本語</span>{% else %}<a href="{{ jp }}" lang="ja">日本語</a>{% endif %}
+    {% if page.url contains "/mendtokyo/" %} / {% if page.lang == "fr" %}<span>FR</span>{% else %}<a href="/mendtokyo/fr/" lang="fr">FR</a>{% endif %}{% endif %}
   </div>
-</div>
+  <button aria-label="{% if page.lang == 'ja' %}メニュー{% else %}Menu{% endif %}" aria-controls="site-nav" aria-expanded="false"><span aria-hidden="true"></span></button>
+  <nav id="site-nav">
+    {% for item in nav %}<a href="{{ item.url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
+  </nav>
+</header>
+<script defer src="/assets/js/gallery-menu.js"></script>

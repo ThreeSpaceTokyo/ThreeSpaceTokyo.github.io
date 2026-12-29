@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<div id="main" role="main">
+  <article class="page {{ page.gallery_class }}">
+    <div class="page__inner-wrap">
+      <header><h1 id="page-title" class="page__title">{{ page.title | escape }}</h1></header>
+      <section class="page__content" itemprop="text">
+        {{ content }}
+      </section>
+    </div>
+  </article>
+</div>

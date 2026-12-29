@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="x-default" href="https://threespacetokyo.com/mendtokyo/">
 {% endif %}
 {% comment %} EN / JA alternates for the rest of the site {% endcomment %}
-{% unless page.permalink == "/mendtokyo/" or page.permalink == "/mendtokyo/fr/" or page.permalink == "/mendtokyo/ja/" %}
+{% unless page.url contains "/mendtokyo/" %}
 {% include lang-alt.html %}
 {% if page.lang == "ja" %}
 <link rel="alternate" hreflang="ja" href="https://threespacetokyo.com{{ page.url }}">
