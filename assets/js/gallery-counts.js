@@ -13,6 +13,10 @@
   const pages = ['about','exhibitions','workshops','mendtokyo','works','floorplan','opencall'];
   function section(path) {
     const slug = path.replace(/^\/ja\//,'/').split('/')[1];
+    if (slug==='exhibitions') {
+      const detail=path.replace(/^\/ja\//,'/').split('/')[2];
+      if (['berlin-sick-sok-out-src','negar-kaghazchi-birthday-stories','yuko-uchida-spirits-in-the-rice-field'].includes(detail)) return detail;
+    }
     if (path.startsWith('/mendtokyo/thanks/')) return 'thanks';
     return !slug ? 'home' : pages.includes(slug) ? slug : 'other';
   }
