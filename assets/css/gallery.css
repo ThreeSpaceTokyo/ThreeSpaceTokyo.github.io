@@ -70,11 +70,9 @@ body.wide #main .page{max-width:940px}
 .home div p:last-child{margin-bottom:0}
 .gallery #main.home h3{margin:0 0 1.6em;font-size:15px;letter-spacing:.055em}
 .home figcaption{font-style:normal;font-weight:400}
-.gallery-about .contact-row{display:flex;gap:1.4em;flex-wrap:wrap}
 .gallery-about .page__content .about-call,.gallery-about summary{font-weight:500;text-decoration:none}
 .gallery-about details[open] summary{margin-bottom:1em}
 .gallery-about:lang(ja) .page__content{line-height:1.85}
-@media(max-width:420px){.gallery-about .page__content .contact-row{font-size:14px;gap:1em}}
 .gallery #main .caption-post :is(h2,p,a){font-family:inherit;font-size:16px;font-weight:400;line-height:inherit;letter-spacing:normal}.gallery #main .caption-post h2{margin:0 0 1.1em}
 @media(min-width:701px){
 .top nav{font-size:13px;color:#484848;gap:clamp(16px,calc(3vw - 4px),46px)}
@@ -237,3 +235,27 @@ body #main .page.exhibitions,#main.single-show{max-width:1020px}
 html:has(.viewer[open]){overflow:hidden}
 @media(max-width:850px){.thumbs{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}}
 @media(max-width:570px){.thumbs{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.viewer[open]{padding-inline:2vw}.viewer div{min-height:90px}.viewer>img{max-height:calc(100dvh - 160px)}}
+
+.gallery-about .page__content .gallery-address{margin-bottom:0}
+.gallery-about .about-photo{margin:1.8em 0 2.25em}
+.gallery-about .about-photo .about-street{margin:0 0 6px}
+.gallery .floor-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,18px);margin:0 0 1.35em;width:100%}
+.gallery .floor-pair figure{display:block;float:none;margin:0;padding:0;width:100%}
+.gallery .floor-pair a{display:block;aspect-ratio:3/4;overflow:hidden;container-type:inline-size}
+.gallery .floor-pair a img{display:block;width:100%;height:100%;max-height:none;object-fit:cover;margin:0;border-radius:0}
+.gallery .floor-pair .shelf-view img{transform:rotate(1.35deg) scale(1.025)}
+@supports (width:1cqw){
+.gallery .floor-pair .shelf-view img{transform:perspective(1100cqw) rotateX(35deg) scaleY(1.221) rotate(1.35deg) scale(1.085)}
+}
+.gallery .page__content .floor-pair figcaption{display:block;font-family:inherit;width:100%;margin:9px 0 0;padding:0;text-align:left;line-height:1.5;font-size:13px;color:#626262}
+#footer{flex-direction:row;flex-wrap:wrap;gap:8px 24px}
+#footer div:first-child>span{margin:0 .35em}
+#footer div:first-child a{text-decoration:underline;text-decoration-color:#ccc;text-underline-offset:3px}
+#footer div:first-child a:hover{ text-decoration-color:currentColor }
+@media(max-width:600px){
+#footer{font-size:12px;flex-direction:column;align-items:flex-start;gap:5px}
+#footer div:first-child a span{display:none}
+}
+.gallery-about .gallery-address span{white-space:nowrap}
+.gallery-about .gallery-address a{text-underline-offset:3px}
+@media(max-width:420px){.gallery-about .page__content .gallery-address{font-size:clamp(14px,4vw,16px)}}

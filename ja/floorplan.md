@@ -42,12 +42,28 @@ Three Space Tokyoは、1963年に建てられた小さな3階建ての倉庫を�
 
 *2階｜収納棚（単位：cm）*
 
-<a href="/assets/floorplan/2f-b.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-b.jpg" alt="階段側から見た2階" style="max-width:60%;"></a>
+<div class="floor-pair">
+  <figure>
+    <a href="/assets/floorplan/2f-b.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-b.jpg" alt="2階の階段と木製の棚" loading="lazy"></a>
+    <figcaption>2階 · 階段側の様子</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/documentation/rikako-otani-open/IG_DhU5mRPGKZX_17971956027213782.jpg?full" target="_blank" rel="noopener" class="shelf-view"><img src="/assets/documentation/rikako-otani-open/IG_DhU5mRPGKZX_17971956027213782.jpg" alt="三方の壁に沿った木製の棚から布が垂れる様子" loading="lazy"></a>
+    <figcaption>2階 · 大谷理佳子「OPEN」展での棚の様子</figcaption>
+  </figure>
+</div>
 
 ## 3階
 
 建物の中で最も静かな部屋です。白い壁と木の腰板、暗い色の床を持つ小さな閉じた空間で、映像や音、親密な作品の展示のほか、トークや小規模なイベントにも適しています。隣に収納スペースがあります。
 
-<a href="/assets/floorplan/3f.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/3f.jpg" alt="映像インスタレーション中の3階" style="max-width:60%;"></a>
-
-*Suzanne Mooney「SPECTRAL LANDSCAPES」展にて撮影*
+<div class="floor-pair">
+  <figure>
+    <a href="/assets/floorplan/3f.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/3f.jpg" alt="3階での映像インスタレーション" loading="lazy"></a>
+    <figcaption>3階 · Suzanne Mooney「SPECTRAL LANDSCAPES」展</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/floorplan/3f-fishbowl.jpeg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/3f-fishbowl.jpeg" alt="3階でフィッシュボウル・ディスカッションに参加する人々" loading="lazy"></a>
+    <figcaption>3階 · Ulrike KuchnerとMark Neyrinckによるフィッシュボウル・ディスカッション「Art, Science and Complexity」</figcaption>
+  </figure>
+</div>

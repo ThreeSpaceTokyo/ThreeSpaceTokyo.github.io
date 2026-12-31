@@ -41,12 +41,28 @@ A raw, workshop-like room with bare concrete walls and a green painted floor, li
 
 *2F · Storage shelving (cm)*
 
-<a href="/assets/floorplan/2f-b.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-b.jpg" alt="2nd floor looking towards the stairs" style="max-width:60%;"></a>
+<div class="floor-pair">
+  <figure>
+    <a href="/assets/floorplan/2f-b.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/2f-b.jpg" alt="Stairs and wooden shelving on the second floor" loading="lazy"></a>
+    <figcaption>2F · View toward the stairs</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/documentation/rikako-otani-open/IG_DhU5mRPGKZX_17971956027213782.jpg?full" target="_blank" rel="noopener" class="shelf-view"><img src="/assets/documentation/rikako-otani-open/IG_DhU5mRPGKZX_17971956027213782.jpg" alt="Fabric draped over the wooden shelves on three sides of the room" loading="lazy"></a>
+    <figcaption>2F · Shelving during <em>OPEN</em> by Rikako Otani</figcaption>
+  </figure>
+</div>
 
 ## 3rd Floor
 
 The top floor is the quietest room in the building: a small, enclosed space with white walls, wood panelling and a dark floor, well suited to video, sound and intimate works, as well as talks and small events. A separate storage space sits beside it.
 
-<a href="/assets/floorplan/3f.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/3f.jpg" alt="3rd floor during a video installation" style="max-width:60%;"></a>
-
-*Photo taken during SPECTRAL LANDSCAPES by Suzanne Mooney*
+<div class="floor-pair">
+  <figure>
+    <a href="/assets/floorplan/3f.jpg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/3f.jpg" alt="Video installation on the third floor" loading="lazy"></a>
+    <figcaption>3F · <em>Spectral Landscapes</em> by Suzanne Mooney</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/floorplan/3f-fishbowl.jpeg?full" target="_blank" rel="noopener"><img src="/assets/floorplan/3f-fishbowl.jpeg" alt="Participants gathered for a fishbowl discussion on the third floor" loading="lazy"></a>
+    <figcaption>3F · <em>Art, Science and Complexity</em>, a fishbowl discussion with Ulrike Kuchner and Mark Neyrinck</figcaption>
+  </figure>
+</div>
