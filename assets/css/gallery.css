@@ -164,14 +164,38 @@ body #main .page.exhibitions,#main.single-show{max-width:1020px}
 .gallery .season-list li{display:grid;grid-template-columns:100px auto;font-size:14px;line-height:1.5;margin:0 0 13px;gap:14px}
 .season-list li span:first-child,.when,.back{color:#686868}
 .gallery .season+p{margin:20px 0 0;font-size:14px}
-.shows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:60px 4%}
 .shows article{scroll-margin-top:28px}
-.gallery .page__content .shows a{display:block;text-decoration:none;color:#202020;font-size:15px;line-height:1.5}
+.gallery .page__content .shows a{text-decoration:none;color:#202020;font-size:15px;line-height:1.5}
 .cover{aspect-ratio:4/5;display:grid;overflow:hidden;place-items:center}
 .cover img{height:100%;object-fit:contain;min-height:0}
 .shows .cover{background:#f6f5f3;grid-template-rows:100%}
-.gallery #main .shows h3{font-size:16px;margin:16px 0 4px;font-weight:500}
-.gallery .shows a:hover h3{text-decoration:underline;text-underline-offset:4px}
+.gallery #main .exhibitions h2:is(#past,#過去の展覧会){margin-bottom:34px}
+.gallery #main .shows{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.gallery #main .shows article+article{margin-top:34px;border-top:1px solid #eae9e6;padding-top:34px}
+.gallery #main .shows article a{display:grid;grid-template-columns:144px minmax(0,1fr);gap:0 clamp(26px,4vw,58px);align-items:start}
+.gallery #main .shows .caption{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 30px;align-items:baseline;color:#262626;font:400 14px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-wrap:anywhere}
+.gallery #main .shows h3{margin:0 0 5px;font-size:18px;line-height:1.35;letter-spacing:0;font-weight:500;text-wrap:pretty}
+.gallery #main .shows .when{grid-area:1/2/2/3;margin:0;white-space:nowrap;color:#737373}
+.gallery #main .shows .intro{display:block;grid-column:1/-1;max-width:67ch;font-size:15px;line-height:1.62;margin:16px 0 13px;color:#393939;text-wrap:pretty}
+.gallery:lang(ja) #main .shows .intro{line-height:1.85;font-size:14px;max-width:45em}
+.gallery #main .shows .more{display:block;grid-column:1/-1;font-size:13px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.gallery #main .shows a:hover h3{text-decoration:none}
+.gallery #main .shows a:hover .more{color:#777}
+@media(max-width:850px){
+.gallery #main .shows article a{grid-template-columns:124px minmax(0,1fr)}
+.gallery #main .shows .caption{display:block}
+.gallery #main .shows .when{margin-top:5px}
+}
+@media(max-width:600px){
+.gallery #main .shows article a{grid-template-columns:84px minmax(0,1fr);grid-template-rows:auto auto 1fr auto auto;gap:0 18px}
+.gallery #main .shows .caption{display:contents}
+.gallery #main .shows .cover{grid-row:1/4;grid-column:1}
+.gallery #main .shows h3{font-size:17px;margin:3px 0 5px}
+.gallery #main .shows .caption>div:first-of-type{font-size:14px}
+.gallery #main .shows .when{grid-area:3/2;font-size:12px;white-space:normal}
+.gallery #main .shows .intro{font-size:14px;margin:16px 0 10px}
+.gallery #main .shows article+article{margin-top:26px;padding-top:26px}
+}
 .when{margin-top:6px;font-size:13px}
 .festival{width:100%;height:100%;background:#202020;color:white;display:block;padding:9%;font-size:clamp(24px,3.4vw,40px);letter-spacing:-.04em;line-height:1.03}
 .festival i{display:block;margin-top:25%;font-family:Georgia,serif}
@@ -183,7 +207,6 @@ body #main .page.exhibitions,#main.single-show{max-width:1020px}
 .single-show strong{font-weight:500}
 .single-show .back{font-size:14px}
 @media(max-width:900px){
-.shows{grid-template-columns:repeat(2,minmax(0,1fr))}
 .gallery .season-list li{grid-template-columns:85px auto;gap:8px;font-size:13px}
 }
 @media(max-width:730px){
@@ -192,7 +215,6 @@ body #main .page.exhibitions,#main.single-show{max-width:1020px}
 .gallery .season-list li{font-size:14px;grid-template-columns:92px auto}
 }
 @media(max-width:540px){
-.shows{grid-template-columns:1fr;gap:44px}
 .gallery #main .exhibitions h2{margin-top:50px}
 .festival{font-size:10vw}
 }
